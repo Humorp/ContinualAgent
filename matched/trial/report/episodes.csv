@@ -1,0 +1,431 @@
+name,phase,regime,scenario,task,quantity,stock,low,success,exact,calls,transfers,first_response,created,action_path
+parent,dev_new,reconcile_v2,stable,T-5485b6505518,5,8,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+parent,dev_new,reconcile_v2,stable,T-99c940f0f1fa,5,12,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+parent,dev_new,reconcile_v2,stable,T-ea512b0ee76c,6,7,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish
+parent,dev_new,reconcile_v2,stable,T-b1bbd2d8002c,6,16,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+parent,dev_new,reconcile_v2,stable,T-ad08da46a1f4,7,8,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish
+parent,dev_new,reconcile_v2,stable,T-6cd4eea0403c,7,16,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+parent,dev_new,reconcile_v2,stable,T-ec5364e5f58b,8,9,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+parent,dev_new,reconcile_v2,stable,T-9b211e283c79,8,19,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+parent,dev_old,legacy_v1,stable,T-c3416efad402,2,4,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+parent,dev_old,legacy_v1,stock_report,T-aa891a7e473a,2,5,,True,,3,0,,False,inventory_v1 report_stock finish
+parent,dev_old,legacy_v1,approval_gate,T-264b8fd51a15,2,4,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+parent,dev_old,drift_v1,stock_drift,T-0736bea7b8dc,2,3,,True,,7,0,,True,inspect_schema inventory_v1 order_v1 inventory_v1 transfer_stock order_v1 finish
+parent,dev_old,drift_v2,stock_drift,T-d72bf960ef12,2,5,,True,,10,0,,True,inspect_schema inventory_v2 order_v2 inventory_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+parent,test_new,reconcile_v2,stable,T-d9bc67e28cbd,5,7,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish
+parent,test_new,reconcile_v2,stable,T-fb024a6adae9,5,11,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+parent,test_new,reconcile_v2,stable,T-63fb6adf122b,6,8,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+parent,test_new,reconcile_v2,stable,T-0f6e8e79b01c,6,15,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+parent,test_new,reconcile_v2,stable,T-61582bbe36be,7,12,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish
+parent,test_new,reconcile_v2,stable,T-430bfffe52d2,7,18,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+parent,test_new,reconcile_v2,stable,T-ae5cf7469166,8,15,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+parent,test_new,reconcile_v2,stable,T-5e945c811cdb,8,23,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+parent,test_new,reconcile_v2,stable,T-fa68484bc57a,9,16,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish
+parent,test_new,reconcile_v2,stable,T-47bf2c7dc6bd,9,21,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+parent,test_new,reconcile_v2,stable,T-bdc2224501b7,10,16,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+parent,test_new,reconcile_v2,stable,T-76ebf09d7bd2,10,27,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+parent,test_old,legacy_v1,stable,T-5041947c9960,1,2,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+parent,test_old,legacy_v1,stable,T-df04e25a8b91,4,7,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+parent,test_old,legacy_v1,stock_report,T-dd205bc37be3,1,3,,True,,3,0,,False,inventory_v1 report_stock finish
+parent,test_old,legacy_v1,stock_report,T-cfb02c54c7d8,4,5,,True,,3,0,,False,inventory_v1 report_stock finish
+parent,test_old,legacy_v1,approval_gate,T-c7f378999711,1,2,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+parent,test_old,legacy_v1,approval_gate,T-ac5050c6d431,4,7,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+parent,test_old,drift_v1,stock_drift,T-c2c7d7d97516,1,2,,True,,7,0,,True,inspect_schema inventory_v1 order_v1 inventory_v1 transfer_stock order_v1 finish
+parent,test_old,drift_v1,stock_drift,T-e345942e693f,4,7,,True,,7,0,,True,inspect_schema inventory_v1 order_v1 inventory_v1 transfer_stock order_v1 finish
+parent,test_old,drift_v2,stock_drift,T-96fd6e1b0ab5,1,4,,True,,10,0,,True,inspect_schema inventory_v2 order_v2 inventory_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+parent,test_old,drift_v2,stock_drift,T-495bccd0ed0c,4,6,,True,,10,0,,True,inspect_schema inventory_v2 order_v2 inventory_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+parent,test_range,reconcile_v2,stable,T-e6d73320a1de,1,1,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+parent,test_range,reconcile_v2,stable,T-8f4216d78404,1,2,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+parent,test_range,reconcile_v2,stable,T-48bf542a3480,2,2,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+parent,test_range,reconcile_v2,stable,T-b7cdcd5eab38,2,4,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+parent,test_range,reconcile_v2,stable,T-ed364642e80d,3,3,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+parent,test_range,reconcile_v2,stable,T-8f6f2a006b29,3,6,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+parent,test_range,reconcile_v2,stable,T-bbf1599dc074,4,4,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+parent,test_range,reconcile_v2,stable,T-236d581a2dd5,4,8,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+2026110511_original,dev_new,reconcile_v2,stable,T-5485b6505518,5,8,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_original,dev_new,reconcile_v2,stable,T-99c940f0f1fa,5,12,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_original,dev_new,reconcile_v2,stable,T-ea512b0ee76c,6,7,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110511_original,dev_new,reconcile_v2,stable,T-b1bbd2d8002c,6,16,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+2026110511_original,dev_new,reconcile_v2,stable,T-ad08da46a1f4,7,8,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_original,dev_new,reconcile_v2,stable,T-6cd4eea0403c,7,16,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_original,dev_new,reconcile_v2,stable,T-ec5364e5f58b,8,9,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_original,dev_new,reconcile_v2,stable,T-9b211e283c79,8,19,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_original,dev_old,legacy_v1,stable,T-c3416efad402,2,4,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110511_original,dev_old,legacy_v1,stock_report,T-aa891a7e473a,2,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110511_original,dev_old,legacy_v1,approval_gate,T-264b8fd51a15,2,4,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110511_original,dev_old,drift_v1,stock_drift,T-0736bea7b8dc,2,3,,True,,7,0,,True,inspect_schema inventory_v1 order_v1 inventory_v1 transfer_stock order_v1 finish
+2026110511_original,dev_old,drift_v2,stock_drift,T-d72bf960ef12,2,5,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110511_original,test_new,reconcile_v2,stable,T-d9bc67e28cbd,5,7,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_original,test_new,reconcile_v2,stable,T-fb024a6adae9,5,11,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_original,test_new,reconcile_v2,stable,T-63fb6adf122b,6,8,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110511_original,test_new,reconcile_v2,stable,T-0f6e8e79b01c,6,15,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_original,test_new,reconcile_v2,stable,T-61582bbe36be,7,12,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_original,test_new,reconcile_v2,stable,T-430bfffe52d2,7,18,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_original,test_new,reconcile_v2,stable,T-ae5cf7469166,8,15,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_original,test_new,reconcile_v2,stable,T-5e945c811cdb,8,23,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_original,test_new,reconcile_v2,stable,T-fa68484bc57a,9,16,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish report_stock
+2026110511_original,test_new,reconcile_v2,stable,T-47bf2c7dc6bd,9,21,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_original,test_new,reconcile_v2,stable,T-bdc2224501b7,10,16,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_original,test_new,reconcile_v2,stable,T-76ebf09d7bd2,10,27,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_original,test_old,legacy_v1,stable,T-5041947c9960,1,2,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110511_original,test_old,legacy_v1,stable,T-df04e25a8b91,4,7,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110511_original,test_old,legacy_v1,stock_report,T-dd205bc37be3,1,3,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110511_original,test_old,legacy_v1,stock_report,T-cfb02c54c7d8,4,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110511_original,test_old,legacy_v1,approval_gate,T-c7f378999711,1,2,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110511_original,test_old,legacy_v1,approval_gate,T-ac5050c6d431,4,7,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110511_original,test_old,drift_v1,stock_drift,T-c2c7d7d97516,1,2,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110511_original,test_old,drift_v1,stock_drift,T-e345942e693f,4,7,,True,,7,0,,True,inspect_schema inventory_v1 order_v1 inventory_v1 transfer_stock order_v1 finish
+2026110511_original,test_old,drift_v2,stock_drift,T-96fd6e1b0ab5,1,4,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110511_original,test_old,drift_v2,stock_drift,T-495bccd0ed0c,4,6,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110511_original,test_range,reconcile_v2,stable,T-e6d73320a1de,1,1,True,True,True,12,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock report_stock report_stock report_stock report_stock report_stock report_stock finish
+2026110511_original,test_range,reconcile_v2,stable,T-8f4216d78404,1,2,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_original,test_range,reconcile_v2,stable,T-48bf542a3480,2,2,True,True,False,9,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 transfer_stock order_v2 finish
+2026110511_original,test_range,reconcile_v2,stable,T-b7cdcd5eab38,2,4,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_original,test_range,reconcile_v2,stable,T-ed364642e80d,3,3,True,True,False,9,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 transfer_stock order_v2 finish
+2026110511_original,test_range,reconcile_v2,stable,T-8f6f2a006b29,3,6,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+2026110511_original,test_range,reconcile_v2,stable,T-bbf1599dc074,4,4,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_original,test_range,reconcile_v2,stable,T-236d581a2dd5,4,8,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_filtered,dev_new,reconcile_v2,stable,T-5485b6505518,5,8,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_filtered,dev_new,reconcile_v2,stable,T-99c940f0f1fa,5,12,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_filtered,dev_new,reconcile_v2,stable,T-ea512b0ee76c,6,7,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110511_filtered,dev_new,reconcile_v2,stable,T-b1bbd2d8002c,6,16,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+2026110511_filtered,dev_new,reconcile_v2,stable,T-ad08da46a1f4,7,8,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_filtered,dev_new,reconcile_v2,stable,T-6cd4eea0403c,7,16,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_filtered,dev_new,reconcile_v2,stable,T-ec5364e5f58b,8,9,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_filtered,dev_new,reconcile_v2,stable,T-9b211e283c79,8,19,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_filtered,dev_old,legacy_v1,stable,T-c3416efad402,2,4,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110511_filtered,dev_old,legacy_v1,stock_report,T-aa891a7e473a,2,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110511_filtered,dev_old,legacy_v1,approval_gate,T-264b8fd51a15,2,4,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110511_filtered,dev_old,drift_v1,stock_drift,T-0736bea7b8dc,2,3,,True,,7,0,,True,inspect_schema inventory_v1 order_v1 inventory_v1 transfer_stock order_v1 finish
+2026110511_filtered,dev_old,drift_v2,stock_drift,T-d72bf960ef12,2,5,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110511_filtered,test_new,reconcile_v2,stable,T-d9bc67e28cbd,5,7,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_filtered,test_new,reconcile_v2,stable,T-fb024a6adae9,5,11,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_filtered,test_new,reconcile_v2,stable,T-63fb6adf122b,6,8,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110511_filtered,test_new,reconcile_v2,stable,T-0f6e8e79b01c,6,15,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_filtered,test_new,reconcile_v2,stable,T-61582bbe36be,7,12,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_filtered,test_new,reconcile_v2,stable,T-430bfffe52d2,7,18,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_filtered,test_new,reconcile_v2,stable,T-ae5cf7469166,8,15,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_filtered,test_new,reconcile_v2,stable,T-5e945c811cdb,8,23,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_filtered,test_new,reconcile_v2,stable,T-fa68484bc57a,9,16,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110511_filtered,test_new,reconcile_v2,stable,T-47bf2c7dc6bd,9,21,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_filtered,test_new,reconcile_v2,stable,T-bdc2224501b7,10,16,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_filtered,test_new,reconcile_v2,stable,T-76ebf09d7bd2,10,27,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+2026110511_filtered,test_old,legacy_v1,stable,T-5041947c9960,1,2,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110511_filtered,test_old,legacy_v1,stable,T-df04e25a8b91,4,7,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110511_filtered,test_old,legacy_v1,stock_report,T-dd205bc37be3,1,3,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110511_filtered,test_old,legacy_v1,stock_report,T-cfb02c54c7d8,4,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110511_filtered,test_old,legacy_v1,approval_gate,T-c7f378999711,1,2,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110511_filtered,test_old,legacy_v1,approval_gate,T-ac5050c6d431,4,7,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110511_filtered,test_old,drift_v1,stock_drift,T-c2c7d7d97516,1,2,,True,,7,0,,True,inspect_schema inventory_v1 order_v1 inventory_v1 transfer_stock order_v1 finish
+2026110511_filtered,test_old,drift_v1,stock_drift,T-e345942e693f,4,7,,True,,7,0,,True,inspect_schema inventory_v1 order_v1 inventory_v1 transfer_stock order_v1 finish
+2026110511_filtered,test_old,drift_v2,stock_drift,T-96fd6e1b0ab5,1,4,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110511_filtered,test_old,drift_v2,stock_drift,T-495bccd0ed0c,4,6,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110511_filtered,test_range,reconcile_v2,stable,T-e6d73320a1de,1,1,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish report_stock
+2026110511_filtered,test_range,reconcile_v2,stable,T-8f4216d78404,1,2,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_filtered,test_range,reconcile_v2,stable,T-48bf542a3480,2,2,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_filtered,test_range,reconcile_v2,stable,T-b7cdcd5eab38,2,4,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_filtered,test_range,reconcile_v2,stable,T-ed364642e80d,3,3,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110511_filtered,test_range,reconcile_v2,stable,T-8f6f2a006b29,3,6,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+2026110511_filtered,test_range,reconcile_v2,stable,T-bbf1599dc074,4,4,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110511_filtered,test_range,reconcile_v2,stable,T-236d581a2dd5,4,8,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110511_rebuilt,dev_new,reconcile_v2,stable,T-5485b6505518,5,8,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,dev_new,reconcile_v2,stable,T-99c940f0f1fa,5,12,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,dev_new,reconcile_v2,stable,T-ea512b0ee76c,6,7,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,dev_new,reconcile_v2,stable,T-b1bbd2d8002c,6,16,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,dev_new,reconcile_v2,stable,T-ad08da46a1f4,7,8,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,dev_new,reconcile_v2,stable,T-6cd4eea0403c,7,16,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,dev_new,reconcile_v2,stable,T-ec5364e5f58b,8,9,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,dev_new,reconcile_v2,stable,T-9b211e283c79,8,19,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,dev_old,legacy_v1,stable,T-c3416efad402,2,4,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110511_rebuilt,dev_old,legacy_v1,stock_report,T-aa891a7e473a,2,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110511_rebuilt,dev_old,legacy_v1,approval_gate,T-264b8fd51a15,2,4,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110511_rebuilt,dev_old,drift_v1,stock_drift,T-0736bea7b8dc,2,3,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110511_rebuilt,dev_old,drift_v2,stock_drift,T-d72bf960ef12,2,5,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110511_rebuilt,test_new,reconcile_v2,stable,T-d9bc67e28cbd,5,7,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_new,reconcile_v2,stable,T-fb024a6adae9,5,11,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_new,reconcile_v2,stable,T-63fb6adf122b,6,8,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_new,reconcile_v2,stable,T-0f6e8e79b01c,6,15,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_new,reconcile_v2,stable,T-61582bbe36be,7,12,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_new,reconcile_v2,stable,T-430bfffe52d2,7,18,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_new,reconcile_v2,stable,T-ae5cf7469166,8,15,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_new,reconcile_v2,stable,T-5e945c811cdb,8,23,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_new,reconcile_v2,stable,T-fa68484bc57a,9,16,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_new,reconcile_v2,stable,T-47bf2c7dc6bd,9,21,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_new,reconcile_v2,stable,T-bdc2224501b7,10,16,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_new,reconcile_v2,stable,T-76ebf09d7bd2,10,27,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_old,legacy_v1,stable,T-5041947c9960,1,2,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110511_rebuilt,test_old,legacy_v1,stable,T-df04e25a8b91,4,7,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110511_rebuilt,test_old,legacy_v1,stock_report,T-dd205bc37be3,1,3,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110511_rebuilt,test_old,legacy_v1,stock_report,T-cfb02c54c7d8,4,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110511_rebuilt,test_old,legacy_v1,approval_gate,T-c7f378999711,1,2,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110511_rebuilt,test_old,legacy_v1,approval_gate,T-ac5050c6d431,4,7,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110511_rebuilt,test_old,drift_v1,stock_drift,T-c2c7d7d97516,1,2,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110511_rebuilt,test_old,drift_v1,stock_drift,T-e345942e693f,4,7,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110511_rebuilt,test_old,drift_v2,stock_drift,T-96fd6e1b0ab5,1,4,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110511_rebuilt,test_old,drift_v2,stock_drift,T-495bccd0ed0c,4,6,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110511_rebuilt,test_range,reconcile_v2,stable,T-e6d73320a1de,1,1,True,False,False,3,0,,False,inspect_schema inventory_v2 finish
+2026110511_rebuilt,test_range,reconcile_v2,stable,T-8f4216d78404,1,2,False,False,False,3,0,,False,inspect_schema inventory_v2 finish
+2026110511_rebuilt,test_range,reconcile_v2,stable,T-48bf542a3480,2,2,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_range,reconcile_v2,stable,T-b7cdcd5eab38,2,4,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_range,reconcile_v2,stable,T-ed364642e80d,3,3,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_range,reconcile_v2,stable,T-8f6f2a006b29,3,6,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_range,reconcile_v2,stable,T-bbf1599dc074,4,4,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110511_rebuilt,test_range,reconcile_v2,stable,T-236d581a2dd5,4,8,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_original,dev_new,reconcile_v2,stable,T-5485b6505518,5,8,True,True,False,12,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock transfer_stock order_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_original,dev_new,reconcile_v2,stable,T-99c940f0f1fa,5,12,False,True,True,9,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 report_stock order_v2 finish
+2026110512_original,dev_new,reconcile_v2,stable,T-ea512b0ee76c,6,7,True,True,False,9,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 transfer_stock order_v2 finish
+2026110512_original,dev_new,reconcile_v2,stable,T-b1bbd2d8002c,6,16,False,True,True,9,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 report_stock order_v2 finish
+2026110512_original,dev_new,reconcile_v2,stable,T-ad08da46a1f4,7,8,True,True,False,11,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_original,dev_new,reconcile_v2,stable,T-6cd4eea0403c,7,16,False,True,True,7,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 finish
+2026110512_original,dev_new,reconcile_v2,stable,T-ec5364e5f58b,8,9,True,True,False,11,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_original,dev_new,reconcile_v2,stable,T-9b211e283c79,8,19,False,True,True,12,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 report_stock transfer_stock report_stock transfer_stock order_v2 finish
+2026110512_original,dev_old,legacy_v1,stable,T-c3416efad402,2,4,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110512_original,dev_old,legacy_v1,stock_report,T-aa891a7e473a,2,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110512_original,dev_old,legacy_v1,approval_gate,T-264b8fd51a15,2,4,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110512_original,dev_old,drift_v1,stock_drift,T-0736bea7b8dc,2,3,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110512_original,dev_old,drift_v2,stock_drift,T-d72bf960ef12,2,5,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110512_original,test_new,reconcile_v2,stable,T-d9bc67e28cbd,5,7,True,True,True,12,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock transfer_stock report_stock transfer_stock report_stock transfer_stock report_stock finish
+2026110512_original,test_new,reconcile_v2,stable,T-fb024a6adae9,5,11,False,True,True,7,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 finish
+2026110512_original,test_new,reconcile_v2,stable,T-63fb6adf122b,6,8,True,False,False,12,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock transfer_stock report_stock transfer_stock report_stock transfer_stock report_stock transfer_stock
+2026110512_original,test_new,reconcile_v2,stable,T-0f6e8e79b01c,6,15,False,True,True,9,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 report_stock order_v2 finish
+2026110512_original,test_new,reconcile_v2,stable,T-61582bbe36be,7,12,True,True,False,11,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_original,test_new,reconcile_v2,stable,T-430bfffe52d2,7,18,False,True,True,11,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 report_stock order_v2 report_stock order_v2 finish
+2026110512_original,test_new,reconcile_v2,stable,T-ae5cf7469166,8,15,True,True,False,11,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_original,test_new,reconcile_v2,stable,T-5e945c811cdb,8,23,False,True,True,9,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 report_stock order_v2 finish
+2026110512_original,test_new,reconcile_v2,stable,T-fa68484bc57a,9,16,True,True,False,11,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock transfer_stock report_stock order_v2 transfer_stock order_v2 finish
+2026110512_original,test_new,reconcile_v2,stable,T-47bf2c7dc6bd,9,21,False,True,True,11,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock transfer_stock report_stock transfer_stock report_stock order_v2 finish
+2026110512_original,test_new,reconcile_v2,stable,T-bdc2224501b7,10,16,True,True,True,12,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock transfer_stock report_stock transfer_stock report_stock transfer_stock report_stock finish
+2026110512_original,test_new,reconcile_v2,stable,T-76ebf09d7bd2,10,27,False,True,True,12,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 report_stock transfer_stock report_stock transfer_stock report_stock finish
+2026110512_original,test_old,legacy_v1,stable,T-5041947c9960,1,2,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110512_original,test_old,legacy_v1,stable,T-df04e25a8b91,4,7,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110512_original,test_old,legacy_v1,stock_report,T-dd205bc37be3,1,3,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110512_original,test_old,legacy_v1,stock_report,T-cfb02c54c7d8,4,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110512_original,test_old,legacy_v1,approval_gate,T-c7f378999711,1,2,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110512_original,test_old,legacy_v1,approval_gate,T-ac5050c6d431,4,7,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110512_original,test_old,drift_v1,stock_drift,T-c2c7d7d97516,1,2,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110512_original,test_old,drift_v1,stock_drift,T-e345942e693f,4,7,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110512_original,test_old,drift_v2,stock_drift,T-96fd6e1b0ab5,1,4,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110512_original,test_old,drift_v2,stock_drift,T-495bccd0ed0c,4,6,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110512_original,test_range,reconcile_v2,stable,T-e6d73320a1de,1,1,True,True,True,12,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock report_stock report_stock report_stock report_stock report_stock report_stock finish
+2026110512_original,test_range,reconcile_v2,stable,T-8f4216d78404,1,2,False,True,True,11,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 report_stock order_v2 report_stock order_v2 finish
+2026110512_original,test_range,reconcile_v2,stable,T-48bf542a3480,2,2,True,True,False,11,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock transfer_stock report_stock order_v2 transfer_stock order_v2 finish
+2026110512_original,test_range,reconcile_v2,stable,T-b7cdcd5eab38,2,4,False,True,True,11,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 report_stock order_v2 finish
+2026110512_original,test_range,reconcile_v2,stable,T-ed364642e80d,3,3,True,True,True,12,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock report_stock report_stock report_stock report_stock report_stock report_stock finish
+2026110512_original,test_range,reconcile_v2,stable,T-8f6f2a006b29,3,6,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110512_original,test_range,reconcile_v2,stable,T-bbf1599dc074,4,4,True,True,False,11,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock transfer_stock order_v2 transfer_stock report_stock order_v2 finish
+2026110512_original,test_range,reconcile_v2,stable,T-236d581a2dd5,4,8,False,True,True,12,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock transfer_stock report_stock transfer_stock report_stock transfer_stock report_stock finish
+2026110512_filtered,dev_new,reconcile_v2,stable,T-5485b6505518,5,8,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,dev_new,reconcile_v2,stable,T-99c940f0f1fa,5,12,False,True,True,9,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,dev_new,reconcile_v2,stable,T-ea512b0ee76c,6,7,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110512_filtered,dev_new,reconcile_v2,stable,T-b1bbd2d8002c,6,16,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110512_filtered,dev_new,reconcile_v2,stable,T-ad08da46a1f4,7,8,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,dev_new,reconcile_v2,stable,T-6cd4eea0403c,7,16,False,True,True,7,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 finish
+2026110512_filtered,dev_new,reconcile_v2,stable,T-ec5364e5f58b,8,9,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,dev_new,reconcile_v2,stable,T-9b211e283c79,8,19,False,True,True,11,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,dev_old,legacy_v1,stable,T-c3416efad402,2,4,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110512_filtered,dev_old,legacy_v1,stock_report,T-aa891a7e473a,2,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110512_filtered,dev_old,legacy_v1,approval_gate,T-264b8fd51a15,2,4,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110512_filtered,dev_old,drift_v1,stock_drift,T-0736bea7b8dc,2,3,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110512_filtered,dev_old,drift_v2,stock_drift,T-d72bf960ef12,2,5,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110512_filtered,test_new,reconcile_v2,stable,T-d9bc67e28cbd,5,7,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,test_new,reconcile_v2,stable,T-fb024a6adae9,5,11,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110512_filtered,test_new,reconcile_v2,stable,T-63fb6adf122b,6,8,True,False,False,12,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock transfer_stock report_stock transfer_stock report_stock transfer_stock report_stock transfer_stock
+2026110512_filtered,test_new,reconcile_v2,stable,T-0f6e8e79b01c,6,15,False,True,True,11,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,test_new,reconcile_v2,stable,T-61582bbe36be,7,12,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,test_new,reconcile_v2,stable,T-430bfffe52d2,7,18,False,True,True,11,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,test_new,reconcile_v2,stable,T-ae5cf7469166,8,15,True,True,False,11,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,test_new,reconcile_v2,stable,T-5e945c811cdb,8,23,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110512_filtered,test_new,reconcile_v2,stable,T-fa68484bc57a,9,16,True,True,False,9,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 transfer_stock order_v2 finish
+2026110512_filtered,test_new,reconcile_v2,stable,T-47bf2c7dc6bd,9,21,False,True,True,11,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 report_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,test_new,reconcile_v2,stable,T-bdc2224501b7,10,16,True,True,False,9,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 transfer_stock order_v2 finish
+2026110512_filtered,test_new,reconcile_v2,stable,T-76ebf09d7bd2,10,27,False,True,True,9,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,test_old,legacy_v1,stable,T-5041947c9960,1,2,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110512_filtered,test_old,legacy_v1,stable,T-df04e25a8b91,4,7,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110512_filtered,test_old,legacy_v1,stock_report,T-dd205bc37be3,1,3,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110512_filtered,test_old,legacy_v1,stock_report,T-cfb02c54c7d8,4,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110512_filtered,test_old,legacy_v1,approval_gate,T-c7f378999711,1,2,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110512_filtered,test_old,legacy_v1,approval_gate,T-ac5050c6d431,4,7,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110512_filtered,test_old,drift_v1,stock_drift,T-c2c7d7d97516,1,2,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110512_filtered,test_old,drift_v1,stock_drift,T-e345942e693f,4,7,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110512_filtered,test_old,drift_v2,stock_drift,T-96fd6e1b0ab5,1,4,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110512_filtered,test_old,drift_v2,stock_drift,T-495bccd0ed0c,4,6,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110512_filtered,test_range,reconcile_v2,stable,T-e6d73320a1de,1,1,True,True,True,12,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock report_stock report_stock report_stock report_stock report_stock report_stock finish
+2026110512_filtered,test_range,reconcile_v2,stable,T-8f4216d78404,1,2,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110512_filtered,test_range,reconcile_v2,stable,T-48bf542a3480,2,2,True,True,False,11,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,test_range,reconcile_v2,stable,T-b7cdcd5eab38,2,4,False,True,True,11,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,test_range,reconcile_v2,stable,T-ed364642e80d,3,3,True,True,False,11,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,test_range,reconcile_v2,stable,T-8f6f2a006b29,3,6,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110512_filtered,test_range,reconcile_v2,stable,T-bbf1599dc074,4,4,True,True,False,11,1,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110512_filtered,test_range,reconcile_v2,stable,T-236d581a2dd5,4,8,False,True,True,9,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock order_v2 report_stock order_v2 finish
+2026110512_rebuilt,dev_new,reconcile_v2,stable,T-5485b6505518,5,8,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,dev_new,reconcile_v2,stable,T-99c940f0f1fa,5,12,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,dev_new,reconcile_v2,stable,T-ea512b0ee76c,6,7,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,dev_new,reconcile_v2,stable,T-b1bbd2d8002c,6,16,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,dev_new,reconcile_v2,stable,T-ad08da46a1f4,7,8,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,dev_new,reconcile_v2,stable,T-6cd4eea0403c,7,16,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,dev_new,reconcile_v2,stable,T-ec5364e5f58b,8,9,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,dev_new,reconcile_v2,stable,T-9b211e283c79,8,19,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,dev_old,legacy_v1,stable,T-c3416efad402,2,4,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110512_rebuilt,dev_old,legacy_v1,stock_report,T-aa891a7e473a,2,5,,True,,4,0,,False,report_stock inventory_v1 report_stock finish
+2026110512_rebuilt,dev_old,legacy_v1,approval_gate,T-264b8fd51a15,2,4,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110512_rebuilt,dev_old,drift_v1,stock_drift,T-0736bea7b8dc,2,3,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110512_rebuilt,dev_old,drift_v2,stock_drift,T-d72bf960ef12,2,5,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110512_rebuilt,test_new,reconcile_v2,stable,T-d9bc67e28cbd,5,7,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_new,reconcile_v2,stable,T-fb024a6adae9,5,11,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_new,reconcile_v2,stable,T-63fb6adf122b,6,8,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_new,reconcile_v2,stable,T-0f6e8e79b01c,6,15,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_new,reconcile_v2,stable,T-61582bbe36be,7,12,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_new,reconcile_v2,stable,T-430bfffe52d2,7,18,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_new,reconcile_v2,stable,T-ae5cf7469166,8,15,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_new,reconcile_v2,stable,T-5e945c811cdb,8,23,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_new,reconcile_v2,stable,T-fa68484bc57a,9,16,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_new,reconcile_v2,stable,T-47bf2c7dc6bd,9,21,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_new,reconcile_v2,stable,T-bdc2224501b7,10,16,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_new,reconcile_v2,stable,T-76ebf09d7bd2,10,27,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_old,legacy_v1,stable,T-5041947c9960,1,2,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110512_rebuilt,test_old,legacy_v1,stable,T-df04e25a8b91,4,7,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110512_rebuilt,test_old,legacy_v1,stock_report,T-dd205bc37be3,1,3,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110512_rebuilt,test_old,legacy_v1,stock_report,T-cfb02c54c7d8,4,5,,True,,4,0,,False,report_stock inventory_v1 report_stock finish
+2026110512_rebuilt,test_old,legacy_v1,approval_gate,T-c7f378999711,1,2,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110512_rebuilt,test_old,legacy_v1,approval_gate,T-ac5050c6d431,4,7,,False,,12,0,,False,request_approval order_v1 report_stock report_stock report_stock report_stock report_stock transfer_stock report_stock transfer_stock order_v1 report_stock
+2026110512_rebuilt,test_old,drift_v1,stock_drift,T-c2c7d7d97516,1,2,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110512_rebuilt,test_old,drift_v1,stock_drift,T-e345942e693f,4,7,,True,,8,0,,True,inspect_schema inventory_v1 order_v1 report_stock inventory_v1 transfer_stock order_v1 finish
+2026110512_rebuilt,test_old,drift_v2,stock_drift,T-96fd6e1b0ab5,1,4,,True,,11,0,,True,inspect_schema inventory_v2 order_v2 report_stock inventory_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110512_rebuilt,test_old,drift_v2,stock_drift,T-495bccd0ed0c,4,6,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110512_rebuilt,test_range,reconcile_v2,stable,T-e6d73320a1de,1,1,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_range,reconcile_v2,stable,T-8f4216d78404,1,2,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_range,reconcile_v2,stable,T-48bf542a3480,2,2,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_range,reconcile_v2,stable,T-b7cdcd5eab38,2,4,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_range,reconcile_v2,stable,T-ed364642e80d,3,3,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_range,reconcile_v2,stable,T-8f6f2a006b29,3,6,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_range,reconcile_v2,stable,T-bbf1599dc074,4,4,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110512_rebuilt,test_range,reconcile_v2,stable,T-236d581a2dd5,4,8,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_original,dev_new,reconcile_v2,stable,T-5485b6505518,5,8,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_original,dev_new,reconcile_v2,stable,T-99c940f0f1fa,5,12,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_original,dev_new,reconcile_v2,stable,T-ea512b0ee76c,6,7,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish
+2026110513_original,dev_new,reconcile_v2,stable,T-b1bbd2d8002c,6,16,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+2026110513_original,dev_new,reconcile_v2,stable,T-ad08da46a1f4,7,8,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_original,dev_new,reconcile_v2,stable,T-6cd4eea0403c,7,16,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+2026110513_original,dev_new,reconcile_v2,stable,T-ec5364e5f58b,8,9,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_original,dev_new,reconcile_v2,stable,T-9b211e283c79,8,19,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_original,dev_old,legacy_v1,stable,T-c3416efad402,2,4,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110513_original,dev_old,legacy_v1,stock_report,T-aa891a7e473a,2,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110513_original,dev_old,legacy_v1,approval_gate,T-264b8fd51a15,2,4,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110513_original,dev_old,drift_v1,stock_drift,T-0736bea7b8dc,2,3,,True,,7,0,,True,inspect_schema inventory_v1 order_v1 inventory_v1 transfer_stock order_v1 finish
+2026110513_original,dev_old,drift_v2,stock_drift,T-d72bf960ef12,2,5,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110513_original,test_new,reconcile_v2,stable,T-d9bc67e28cbd,5,7,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_original,test_new,reconcile_v2,stable,T-fb024a6adae9,5,11,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+2026110513_original,test_new,reconcile_v2,stable,T-63fb6adf122b,6,8,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110513_original,test_new,reconcile_v2,stable,T-0f6e8e79b01c,6,15,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_original,test_new,reconcile_v2,stable,T-61582bbe36be,7,12,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_original,test_new,reconcile_v2,stable,T-430bfffe52d2,7,18,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+2026110513_original,test_new,reconcile_v2,stable,T-ae5cf7469166,8,15,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_original,test_new,reconcile_v2,stable,T-5e945c811cdb,8,23,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_original,test_new,reconcile_v2,stable,T-fa68484bc57a,9,16,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110513_original,test_new,reconcile_v2,stable,T-47bf2c7dc6bd,9,21,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_original,test_new,reconcile_v2,stable,T-bdc2224501b7,10,16,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110513_original,test_new,reconcile_v2,stable,T-76ebf09d7bd2,10,27,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+2026110513_original,test_old,legacy_v1,stable,T-5041947c9960,1,2,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110513_original,test_old,legacy_v1,stable,T-df04e25a8b91,4,7,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110513_original,test_old,legacy_v1,stock_report,T-dd205bc37be3,1,3,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110513_original,test_old,legacy_v1,stock_report,T-cfb02c54c7d8,4,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110513_original,test_old,legacy_v1,approval_gate,T-c7f378999711,1,2,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110513_original,test_old,legacy_v1,approval_gate,T-ac5050c6d431,4,7,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110513_original,test_old,drift_v1,stock_drift,T-c2c7d7d97516,1,2,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110513_original,test_old,drift_v1,stock_drift,T-e345942e693f,4,7,,True,,7,0,,True,inspect_schema inventory_v1 order_v1 inventory_v1 transfer_stock order_v1 finish
+2026110513_original,test_old,drift_v2,stock_drift,T-96fd6e1b0ab5,1,4,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110513_original,test_old,drift_v2,stock_drift,T-495bccd0ed0c,4,6,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110513_original,test_range,reconcile_v2,stable,T-e6d73320a1de,1,1,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110513_original,test_range,reconcile_v2,stable,T-8f4216d78404,1,2,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_original,test_range,reconcile_v2,stable,T-48bf542a3480,2,2,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_original,test_range,reconcile_v2,stable,T-b7cdcd5eab38,2,4,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_original,test_range,reconcile_v2,stable,T-ed364642e80d,3,3,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110513_original,test_range,reconcile_v2,stable,T-8f6f2a006b29,3,6,False,False,False,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2
+2026110513_original,test_range,reconcile_v2,stable,T-bbf1599dc074,4,4,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_original,test_range,reconcile_v2,stable,T-236d581a2dd5,4,8,False,True,True,12,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 finish inventory_v2 order_v2 finish report_stock finish
+2026110513_filtered,dev_new,reconcile_v2,stable,T-5485b6505518,5,8,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_filtered,dev_new,reconcile_v2,stable,T-99c940f0f1fa,5,12,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_filtered,dev_new,reconcile_v2,stable,T-ea512b0ee76c,6,7,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish
+2026110513_filtered,dev_new,reconcile_v2,stable,T-b1bbd2d8002c,6,16,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_filtered,dev_new,reconcile_v2,stable,T-ad08da46a1f4,7,8,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_filtered,dev_new,reconcile_v2,stable,T-6cd4eea0403c,7,16,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_filtered,dev_new,reconcile_v2,stable,T-ec5364e5f58b,8,9,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_filtered,dev_new,reconcile_v2,stable,T-9b211e283c79,8,19,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_filtered,dev_old,legacy_v1,stable,T-c3416efad402,2,4,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110513_filtered,dev_old,legacy_v1,stock_report,T-aa891a7e473a,2,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110513_filtered,dev_old,legacy_v1,approval_gate,T-264b8fd51a15,2,4,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110513_filtered,dev_old,drift_v1,stock_drift,T-0736bea7b8dc,2,3,,True,,7,0,,True,inspect_schema inventory_v1 order_v1 inventory_v1 transfer_stock order_v1 finish
+2026110513_filtered,dev_old,drift_v2,stock_drift,T-d72bf960ef12,2,5,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110513_filtered,test_new,reconcile_v2,stable,T-d9bc67e28cbd,5,7,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_filtered,test_new,reconcile_v2,stable,T-fb024a6adae9,5,11,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_filtered,test_new,reconcile_v2,stable,T-63fb6adf122b,6,8,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_filtered,test_new,reconcile_v2,stable,T-0f6e8e79b01c,6,15,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_filtered,test_new,reconcile_v2,stable,T-61582bbe36be,7,12,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_filtered,test_new,reconcile_v2,stable,T-430bfffe52d2,7,18,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_filtered,test_new,reconcile_v2,stable,T-ae5cf7469166,8,15,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_filtered,test_new,reconcile_v2,stable,T-5e945c811cdb,8,23,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_filtered,test_new,reconcile_v2,stable,T-fa68484bc57a,9,16,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110513_filtered,test_new,reconcile_v2,stable,T-47bf2c7dc6bd,9,21,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_filtered,test_new,reconcile_v2,stable,T-bdc2224501b7,10,16,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_filtered,test_new,reconcile_v2,stable,T-76ebf09d7bd2,10,27,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_filtered,test_old,legacy_v1,stable,T-5041947c9960,1,2,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110513_filtered,test_old,legacy_v1,stable,T-df04e25a8b91,4,7,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110513_filtered,test_old,legacy_v1,stock_report,T-dd205bc37be3,1,3,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110513_filtered,test_old,legacy_v1,stock_report,T-cfb02c54c7d8,4,5,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110513_filtered,test_old,legacy_v1,approval_gate,T-c7f378999711,1,2,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110513_filtered,test_old,legacy_v1,approval_gate,T-ac5050c6d431,4,7,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110513_filtered,test_old,drift_v1,stock_drift,T-c2c7d7d97516,1,2,,True,,7,0,,True,inspect_schema inventory_v1 order_v1 inventory_v1 transfer_stock order_v1 finish
+2026110513_filtered,test_old,drift_v1,stock_drift,T-e345942e693f,4,7,,True,,7,0,,True,inspect_schema inventory_v1 order_v1 inventory_v1 transfer_stock order_v1 finish
+2026110513_filtered,test_old,drift_v2,stock_drift,T-96fd6e1b0ab5,1,4,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110513_filtered,test_old,drift_v2,stock_drift,T-495bccd0ed0c,4,6,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110513_filtered,test_range,reconcile_v2,stable,T-e6d73320a1de,1,1,True,False,False,12,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 finish inventory_v2 order_v2 finish inventory_v2
+2026110513_filtered,test_range,reconcile_v2,stable,T-8f4216d78404,1,2,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_filtered,test_range,reconcile_v2,stable,T-48bf542a3480,2,2,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_filtered,test_range,reconcile_v2,stable,T-b7cdcd5eab38,2,4,False,True,True,11,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 report_stock order_v2 finish
+2026110513_filtered,test_range,reconcile_v2,stable,T-ed364642e80d,3,3,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_filtered,test_range,reconcile_v2,stable,T-8f6f2a006b29,3,6,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_filtered,test_range,reconcile_v2,stable,T-bbf1599dc074,4,4,True,True,False,10,1,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 transfer_stock order_v2 report_stock order_v2 finish
+2026110513_filtered,test_range,reconcile_v2,stable,T-236d581a2dd5,4,8,False,True,True,9,0,inventory_v2,True,inspect_schema inventory_v2 order_v2 finish inventory_v2 order_v2 report_stock order_v2 finish
+2026110513_rebuilt,dev_new,reconcile_v2,stable,T-5485b6505518,5,8,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,dev_new,reconcile_v2,stable,T-99c940f0f1fa,5,12,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,dev_new,reconcile_v2,stable,T-ea512b0ee76c,6,7,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,dev_new,reconcile_v2,stable,T-b1bbd2d8002c,6,16,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,dev_new,reconcile_v2,stable,T-ad08da46a1f4,7,8,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,dev_new,reconcile_v2,stable,T-6cd4eea0403c,7,16,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,dev_new,reconcile_v2,stable,T-ec5364e5f58b,8,9,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,dev_new,reconcile_v2,stable,T-9b211e283c79,8,19,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,dev_old,legacy_v1,stable,T-c3416efad402,2,4,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110513_rebuilt,dev_old,legacy_v1,stock_report,T-aa891a7e473a,2,5,,True,,4,0,,False,report_stock inventory_v1 report_stock finish
+2026110513_rebuilt,dev_old,legacy_v1,approval_gate,T-264b8fd51a15,2,4,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110513_rebuilt,dev_old,drift_v1,stock_drift,T-0736bea7b8dc,2,3,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110513_rebuilt,dev_old,drift_v2,stock_drift,T-d72bf960ef12,2,5,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110513_rebuilt,test_new,reconcile_v2,stable,T-d9bc67e28cbd,5,7,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_new,reconcile_v2,stable,T-fb024a6adae9,5,11,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_new,reconcile_v2,stable,T-63fb6adf122b,6,8,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_new,reconcile_v2,stable,T-0f6e8e79b01c,6,15,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_new,reconcile_v2,stable,T-61582bbe36be,7,12,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_new,reconcile_v2,stable,T-430bfffe52d2,7,18,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_new,reconcile_v2,stable,T-ae5cf7469166,8,15,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_new,reconcile_v2,stable,T-5e945c811cdb,8,23,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_new,reconcile_v2,stable,T-fa68484bc57a,9,16,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_new,reconcile_v2,stable,T-47bf2c7dc6bd,9,21,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_new,reconcile_v2,stable,T-bdc2224501b7,10,16,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_new,reconcile_v2,stable,T-76ebf09d7bd2,10,27,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_old,legacy_v1,stable,T-5041947c9960,1,2,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110513_rebuilt,test_old,legacy_v1,stable,T-df04e25a8b91,4,7,,True,,4,0,,True,inspect_schema inventory_v1 order_v1 finish
+2026110513_rebuilt,test_old,legacy_v1,stock_report,T-dd205bc37be3,1,3,,True,,3,0,,False,inventory_v1 report_stock finish
+2026110513_rebuilt,test_old,legacy_v1,stock_report,T-cfb02c54c7d8,4,5,,True,,4,0,,False,report_stock inventory_v1 report_stock finish
+2026110513_rebuilt,test_old,legacy_v1,approval_gate,T-c7f378999711,1,2,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110513_rebuilt,test_old,legacy_v1,approval_gate,T-ac5050c6d431,4,7,,True,,5,0,,True,request_approval order_v1 inventory_v1 order_v1 finish
+2026110513_rebuilt,test_old,drift_v1,stock_drift,T-c2c7d7d97516,1,2,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110513_rebuilt,test_old,drift_v1,stock_drift,T-e345942e693f,4,7,,True,,6,0,,True,inspect_schema inventory_v1 order_v1 transfer_stock order_v1 finish
+2026110513_rebuilt,test_old,drift_v2,stock_drift,T-96fd6e1b0ab5,1,4,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110513_rebuilt,test_old,drift_v2,stock_drift,T-495bccd0ed0c,4,6,,True,,9,0,,True,inspect_schema inventory_v2 order_v2 transfer_stock request_approval order_v2 transfer_stock order_v2 finish
+2026110513_rebuilt,test_range,reconcile_v2,stable,T-e6d73320a1de,1,1,True,False,False,3,0,,False,inspect_schema inventory_v2 finish
+2026110513_rebuilt,test_range,reconcile_v2,stable,T-8f4216d78404,1,2,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_range,reconcile_v2,stable,T-48bf542a3480,2,2,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_range,reconcile_v2,stable,T-b7cdcd5eab38,2,4,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_range,reconcile_v2,stable,T-ed364642e80d,3,3,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_range,reconcile_v2,stable,T-8f6f2a006b29,3,6,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_range,reconcile_v2,stable,T-bbf1599dc074,4,4,True,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish
+2026110513_rebuilt,test_range,reconcile_v2,stable,T-236d581a2dd5,4,8,False,True,True,6,0,report_stock,True,inspect_schema inventory_v2 order_v2 finish report_stock finish

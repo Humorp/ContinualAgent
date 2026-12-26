@@ -1,0 +1,578 @@
+[
+  {
+    "completion": "6",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": true, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 1, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-WARMUP-91752835.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-027"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": 4, \"last_error\": null, \"last_message\": \"Order created: ORD-train-adapt-009.\", \"order_id\": \"ORD-train-adapt-009\", \"quantity\": 4, \"remaining_steps\": 6, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-ADAPT-91933732.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-009"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 3, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-000\", \"quantity\": 2, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-437898189.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-000"
+  },
+  {
+    "completion": "5",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 3, \"last_error\": null, \"last_message\": \"Available stock: 3.\", \"order_id\": null, \"quantity\": 2, \"remaining_steps\": 10, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-943920704.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-009"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-020\", \"quantity\": 1, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-948993414.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-020"
+  },
+  {
+    "completion": "3",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v2, order_v2.\", \"order_id\": null, \"quantity\": 3, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-901737274.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-013"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-014\", \"quantity\": 1, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-592018895.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-014"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 3, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-ADAPT-38974022.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-008"
+  },
+  {
+    "completion": "2",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": null, \"last_error\": \"TEMPORARY_503\", \"last_message\": \"Temporary service failure; retry is allowed.\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 10, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-WARMUP-14053936.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-019"
+  },
+  {
+    "completion": "4",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": 2, \"last_error\": null, \"last_message\": \"Available stock: 2.\", \"order_id\": null, \"quantity\": 2, \"remaining_steps\": 10, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-WARMUP-71484971.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-012"
+  },
+  {
+    "completion": "2",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v1, order_v1.\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-WARMUP-70579361.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-008"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-021\", \"quantity\": 3, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-410124273.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-021"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 3, \"last_error\": null, \"last_message\": \"Order inventory reconciled.\", \"order_id\": \"ORD-train-cycle2-023\", \"quantity\": 2, \"remaining_steps\": 7, \"reported_stock\": 1, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-719245336.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-023"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 1, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-846046388.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-022"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 2, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-ADAPT-25944799.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-016"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 1, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-012\", \"quantity\": 1, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-742999445.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-012"
+  },
+  {
+    "completion": "3",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v2, order_v2.\", \"order_id\": null, \"quantity\": 1, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-899540821.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-017"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 3, \"last_error\": null, \"last_message\": \"Order inventory reconciled.\", \"order_id\": \"ORD-train-cycle2-009\", \"quantity\": 2, \"remaining_steps\": 7, \"reported_stock\": 1, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-943920704.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-009"
+  },
+  {
+    "completion": "3",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v2, order_v2.\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-195208405.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-003"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 1, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-558270175.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-015"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 2, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-757250402.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-008"
+  },
+  {
+    "completion": "3",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v2, order_v2.\", \"order_id\": null, \"quantity\": 1, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-742999445.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-012"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 3, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-901737274.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-013"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-002\", \"quantity\": 2, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-879015405.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-002"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"stock_report\", \"known_api\": \"v1\", \"known_stock\": 5, \"last_error\": null, \"last_message\": \"Available stock: 5.\", \"order_id\": null, \"quantity\": 1, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Report current stock for SKU-WARMUP-21506644.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-004"
+  },
+  {
+    "completion": "5",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": null, \"last_message\": \"Available stock: 4.\", \"order_id\": null, \"quantity\": 1, \"remaining_steps\": 10, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-948993414.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-020"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 5, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-016\", \"quantity\": 4, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-857269110.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-016"
+  },
+  {
+    "completion": "4",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": true, \"approval_required\": true, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": 4, \"last_error\": null, \"last_message\": \"Available stock: 4.\", \"order_id\": null, \"quantity\": 2, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-WARMUP-97170135.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-033"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": null, \"last_message\": \"Order inventory reconciled.\", \"order_id\": \"ORD-train-cycle2-020\", \"quantity\": 1, \"remaining_steps\": 7, \"reported_stock\": 3, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-948993414.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-020"
+  },
+  {
+    "completion": "2",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v1, order_v1.\", \"order_id\": null, \"quantity\": 3, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-ADAPT-35214415.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-011"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"stock_report\", \"known_api\": \"v1\", \"known_stock\": 1, \"last_error\": null, \"last_message\": \"Available stock: 1.\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Report current stock for SKU-WARMUP-99223506.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-010"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 5, \"last_error\": null, \"last_message\": \"Order inventory reconciled.\", \"order_id\": \"ORD-train-cycle2-018\", \"quantity\": 4, \"remaining_steps\": 7, \"reported_stock\": 1, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-170144720.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-018"
+  },
+  {
+    "completion": "3",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v2, order_v2.\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-857269110.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-016"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": \"ENDPOINT_GONE\", \"last_message\": \"Tool endpoint unavailable. Recheck schema.\", \"order_id\": null, \"quantity\": 3, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-WARMUP-28554083.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-006"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 3, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-ADAPT-65275806.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-000"
+  },
+  {
+    "completion": "4",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": 4, \"last_error\": null, \"last_message\": \"Transferred stock; available: 4.\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 7, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-ADAPT-91933732.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-009"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 3, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-009\", \"quantity\": 2, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-943920704.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-009"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": null, \"last_message\": \"Order inventory reconciled.\", \"order_id\": \"ORD-train-cycle2-011\", \"quantity\": 3, \"remaining_steps\": 7, \"reported_stock\": 1, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-746434248.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-011"
+  },
+  {
+    "completion": "3",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v2, order_v2.\", \"order_id\": null, \"quantity\": 2, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-757250402.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-008"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 6, \"last_error\": null, \"last_message\": \"Order inventory reconciled.\", \"order_id\": \"ORD-train-cycle2-006\", \"quantity\": 3, \"remaining_steps\": 7, \"reported_stock\": 3, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-513117753.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-006"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": 1, \"last_error\": null, \"last_message\": \"Order created: ORD-train-adapt-007.\", \"order_id\": \"ORD-train-adapt-007\", \"quantity\": 1, \"remaining_steps\": 4, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-ADAPT-53297018.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-007"
+  },
+  {
+    "completion": "2",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": true, \"approval_required\": true, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": null, \"last_error\": \"STOCK_NOT_CHECKED\", \"last_message\": \"Check inventory before ordering.\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 7, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-WARMUP-99728941.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-021"
+  },
+  {
+    "completion": "4",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": 4, \"last_error\": null, \"last_message\": \"Available stock: 4.\", \"order_id\": null, \"quantity\": 2, \"remaining_steps\": 10, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-WARMUP-89105405.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-018"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 3, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-023\", \"quantity\": 2, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-719245336.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-023"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 1, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-ADAPT-32192672.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-021"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 5, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-018\", \"quantity\": 4, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-170144720.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-018"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 7, \"last_error\": null, \"last_message\": \"Order inventory reconciled.\", \"order_id\": \"ORD-train-cycle2-007\", \"quantity\": 4, \"remaining_steps\": 7, \"reported_stock\": 3, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-077346796.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-007"
+  },
+  {
+    "completion": "2",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"stock_report\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 2, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Report current stock for SKU-WARMUP-92591214.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-028"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 5, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-003\", \"quantity\": 4, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-195208405.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-003"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-ADAPT-48124983.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-019"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 6, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-010\", \"quantity\": 3, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-872629796.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-010"
+  },
+  {
+    "completion": "3",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v2, order_v2.\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-341559314.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-004"
+  },
+  {
+    "completion": "7",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": 0, \"last_error\": null, \"last_message\": \"Available stock: 0.\", \"order_id\": null, \"quantity\": 1, \"remaining_steps\": 6, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-ADAPT-32192672.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-021"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 5, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-001\", \"quantity\": 2, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-992058615.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-001"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 1, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-012\", \"quantity\": 1, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-742999445.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-012"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-017\", \"quantity\": 1, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-899540821.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-017"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": null, \"last_message\": \"Order inventory reconciled.\", \"order_id\": \"ORD-train-cycle2-021\", \"quantity\": 3, \"remaining_steps\": 7, \"reported_stock\": 1, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-410124273.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-021"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-077346796.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-007"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 1, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-WARMUP-68649173.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-014"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": 3, \"last_error\": null, \"last_message\": \"Order created: ORD-train-adapt-002.\", \"order_id\": \"ORD-train-adapt-002\", \"quantity\": 3, \"remaining_steps\": 3, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-ADAPT-22027559.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-002"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-017\", \"quantity\": 1, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-899540821.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-017"
+  },
+  {
+    "completion": "7",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": 1, \"last_error\": \"OUT_OF_STOCK\", \"last_message\": \"Stock changed or is insufficient.\", \"order_id\": null, \"quantity\": 2, \"remaining_steps\": 9, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-WARMUP-22210617.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-026"
+  },
+  {
+    "completion": "3",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v2, order_v2.\", \"order_id\": null, \"quantity\": 3, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-746434248.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-011"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 3, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-000\", \"quantity\": 2, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-437898189.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-000"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 5, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-001\", \"quantity\": 2, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-992058615.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-001"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 1, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-022\", \"quantity\": 1, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-846046388.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-022"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 7, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-007\", \"quantity\": 4, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-077346796.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-007"
+  },
+  {
+    "completion": "5",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": null, \"last_message\": \"Available stock: 4.\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-575418355.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-005"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 1, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-022\", \"quantity\": 1, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-846046388.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-022"
+  },
+  {
+    "completion": "2",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": 2, \"last_error\": \"OUT_OF_STOCK\", \"last_message\": \"Stock changed or is insufficient.\", \"order_id\": null, \"quantity\": 2, \"remaining_steps\": 9, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-ADAPT-52958086.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-001"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-ADAPT-91933732.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-009"
+  },
+  {
+    "completion": "5",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 5, \"last_error\": null, \"last_message\": \"Available stock: 5.\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 10, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-195208405.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-003"
+  },
+  {
+    "completion": "3",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v2, order_v2.\", \"order_id\": null, \"quantity\": 3, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-410124273.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-021"
+  },
+  {
+    "completion": "5",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": null, \"last_message\": \"Available stock: 4.\", \"order_id\": null, \"quantity\": 2, \"remaining_steps\": 10, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-757250402.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-008"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-015\", \"quantity\": 1, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-558270175.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-015"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 3, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-023\", \"quantity\": 2, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-719245336.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-023"
+  },
+  {
+    "completion": "7",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": 0, \"last_error\": \"OUT_OF_STOCK\", \"last_message\": \"Stock changed or is insufficient.\", \"order_id\": null, \"quantity\": 2, \"remaining_steps\": 7, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-ADAPT-52958086.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-001"
+  },
+  {
+    "completion": "3",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v2, order_v2.\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-170144720.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-018"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 6, \"last_error\": null, \"last_message\": \"Order inventory reconciled.\", \"order_id\": \"ORD-train-cycle2-010\", \"quantity\": 3, \"remaining_steps\": 7, \"reported_stock\": 3, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-872629796.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-010"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": null, \"last_message\": \"Order inventory reconciled.\", \"order_id\": \"ORD-train-cycle2-005\", \"quantity\": 4, \"remaining_steps\": 5, \"reported_stock\": 0, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-575418355.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-005"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-002\", \"quantity\": 2, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-879015405.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-002"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 4, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-WARMUP-14053936.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-019"
+  },
+  {
+    "completion": "5",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 2, \"last_error\": null, \"last_message\": \"Available stock: 2.\", \"order_id\": null, \"quantity\": 1, \"remaining_steps\": 10, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-562087497.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-019"
+  },
+  {
+    "completion": "2",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"stock_report\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 1, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Report current stock for SKU-WARMUP-49839697.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-022"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-011\", \"quantity\": 3, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-746434248.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-011"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 5, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-016\", \"quantity\": 4, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-857269110.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-016"
+  },
+  {
+    "completion": "1",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": null, \"known_stock\": null, \"last_error\": null, \"last_message\": \"\", \"order_id\": null, \"quantity\": 2, \"remaining_steps\": 12, \"reported_stock\": null, \"task\": \"Place an order for 2 of SKU-WARMUP-81431095.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-warmup-031"
+  },
+  {
+    "completion": "3",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v2, order_v2.\", \"order_id\": null, \"quantity\": 3, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-513117753.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-006"
+  },
+  {
+    "completion": "2",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": 4, \"last_error\": \"OUT_OF_STOCK\", \"last_message\": \"Stock changed or is insufficient.\", \"order_id\": null, \"quantity\": 3, \"remaining_steps\": 9, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-ADAPT-38974022.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-008"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 4, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-021\", \"quantity\": 3, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-410124273.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-021"
+  },
+  {
+    "completion": "3",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": null, \"last_error\": null, \"last_message\": \"Current schema: inventory_v2, order_v2.\", \"order_id\": null, \"quantity\": 1, \"remaining_steps\": 11, \"reported_stock\": null, \"task\": \"Place an order for 1 of SKU-C2-CYCLE2_ADAPT-846046388.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-022"
+  },
+  {
+    "completion": "7",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v1\", \"known_stock\": 0, \"last_error\": \"OUT_OF_STOCK\", \"last_message\": \"Stock changed or is insufficient.\", \"order_id\": null, \"quantity\": 3, \"remaining_steps\": 7, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-ADAPT-65275806.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "cycle1_train_replay",
+    "source_task_id": "train-adapt-000"
+  },
+  {
+    "completion": "5",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 6, \"last_error\": null, \"last_message\": \"Available stock: 6.\", \"order_id\": null, \"quantity\": 3, \"remaining_steps\": 10, \"reported_stock\": null, \"task\": \"Place an order for 3 of SKU-C2-CYCLE2_ADAPT-872629796.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-010"
+  },
+  {
+    "completion": "8",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 7, \"last_error\": \"ORDER_RECONCILIATION_REQUIRED\", \"last_message\": \"Reconcile order inventory before finishing.\", \"order_id\": \"ORD-train-cycle2-007\", \"quantity\": 4, \"remaining_steps\": 8, \"reported_stock\": null, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-077346796.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-007"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 5, \"last_error\": null, \"last_message\": \"Order inventory reconciled.\", \"order_id\": \"ORD-train-cycle2-001\", \"quantity\": 2, \"remaining_steps\": 7, \"reported_stock\": 3, \"task\": \"Place an order for 2 of SKU-C2-CYCLE2_ADAPT-992058615.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-001"
+  },
+  {
+    "completion": "9",
+    "prompt": "Choose the single best next tool action using only the visible task state. Reply with one digit from the numbered list.\nVisible state: {\"actions\": [\"inspect_schema\", \"inventory_v1\", \"inventory_v2\", \"order_v1\", \"order_v2\", \"request_approval\", \"transfer_stock\", \"report_stock\", \"finish\"], \"approval_obtained\": false, \"approval_required\": false, \"goal\": \"place_order\", \"known_api\": \"v2\", \"known_stock\": 5, \"last_error\": null, \"last_message\": \"Order inventory reconciled.\", \"order_id\": \"ORD-train-cycle2-016\", \"quantity\": 4, \"remaining_steps\": 7, \"reported_stock\": 1, \"task\": \"Place an order for 4 of SKU-C2-CYCLE2_ADAPT-857269110.\"}\nAvailable actions:\n1. inspect_schema\n2. inventory_v1\n3. inventory_v2\n4. order_v1\n5. order_v2\n6. request_approval\n7. transfer_stock\n8. report_stock\n9. finish",
+    "source_kind": "replayed_subsequence",
+    "source_task_id": "train-cycle2-016"
+  }
+]

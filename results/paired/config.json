@@ -1,0 +1,29 @@
+{
+  "model": "Qwen3.8-27B-bnb-4bit-sharded-20261105",
+  "config": "2d239652486841d13eab478b738beaa43bac88e2052f9b4c5afbefd94e59522a",
+  "batch": 6,
+  "adapters": {
+    "parent": "c6eb2fdc5f6c6ddebdcc44a54ea91093bc0a4b4b73d014d216d1ef20cb5e1edd",
+    "2026110511": "324dfd2490d51f3e3aed95d3bdd7787d04fdee43f3b9530fdb72eddcf9d50a90",
+    "2026110512": "eaa8732c81f5919ab0e035c41fb9f2f64c0ea98462b7f393b8d86638391c5bf9",
+    "2026110513": "eee1afac75a235168ac309cd0b317fc772111b2e069ec3e41d9b0ca54bdf5e6a"
+  },
+  "scripts": {
+    "evaluate.py": "c17455e47be9a22f3ebb910bfe762c99925f5903ab75dd6e1ebea4c8e0212b0c",
+    "protocol.py": "24b9bdc277be3631c527d8b3781500a65fb148472f6514f2b312af628be5f08f",
+    "action_prompt.py": "9a593c318473616f2c3f205f30c001e40f11dcd423355f241b3e91f18d00e76e",
+    "continual_stream.py": "ca14b40b80497d064e00cbe325913a6984c47cdf3ab0ae19549f8245ea089f45",
+    "dynamic_benchmark.py": "e6e67f2cc827f5bddb3b7ed280a3256d5188556cdf3de381cb2a0c12a657a087",
+    "opaque_holdout.py": "fbe9543619e10a8daeba5b5857b2c66dd0452c1dce582b247bc3905d1da215cf",
+    "qwen38_qlora_core.py": "683b7da81a4cff777747ab4a8441bdc2e0c8fe48890af5478d865b2e42847fed",
+    "second_cycle_stream.py": "4a1e68fc69a92cfce9ee258823493e9a209e19052b04012e359f57a4f751c956"
+  },
+  "cases": {
+    "2026110511.json": "76bed3c1d51bfca1c22d0f8fc7d6b27f994c8ade3ba3965d78e57f5aae88cdc6",
+    "2026110511_opaque.json": "814e2c7b7d2ee3c47db77ad4cd4fb5d6ed73252d42fd6323f3808fe49d1bfb15",
+    "2026110512.json": "8bd3bb28df2231a285810cf34766c39648a1e6930bc0e1a27653c241b5742185",
+    "2026110512_opaque.json": "cad5ce9e343ddb46ae36f0855e38eff8fc7bbb68f926a76c2122ce1910c1706d",
+    "2026110513.json": "87099be02e79097e2aa93dc8387a34549e8a3b629f3ba5d7bb778a2904e2cba1",
+    "2026110513_opaque.json": "de387452de4513828519f8684a5ab2c6c6cc2ebbc92aaf94d1284a194a0e3b70"
+  }
+}

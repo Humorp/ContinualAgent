@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "seed": 20261104,
+  "phase_order": [
+    "warmup",
+    "adapt",
+    "dev",
+    "final",
+    "old_revisit",
+    "next_change"
+  ],
+  "entries": [
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-000",
+      "scenario": "stable",
+      "sku": "SKU-WARMUP-49769742",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-001",
+      "scenario": "transient_503",
+      "sku": "SKU-WARMUP-30607256",
+      "quantity": 4,
+      "initial_stock": 4
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-002",
+      "scenario": "shortage",
+      "sku": "SKU-WARMUP-00874523",
+      "quantity": 4,
+      "initial_stock": 3
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-003",
+      "scenario": "approval_gate",
+      "sku": "SKU-WARMUP-50416685",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-004",
+      "scenario": "stock_report",
+      "sku": "SKU-WARMUP-21506644",
+      "quantity": 1,
+      "initial_stock": 5
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-005",
+      "scenario": "stock_drift",
+      "sku": "SKU-WARMUP-15481972",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-006",
+      "scenario": "stable",
+      "sku": "SKU-WARMUP-28554083",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-007",
+      "scenario": "transient_503",
+      "sku": "SKU-WARMUP-73876092",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-008",
+      "scenario": "shortage",
+      "sku": "SKU-WARMUP-70579361",
+      "quantity": 4,
+      "initial_stock": 3
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-009",
+      "scenario": "approval_gate",
+      "sku": "SKU-WARMUP-71370304",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-010",
+      "scenario": "stock_report",
+      "sku": "SKU-WARMUP-99223506",
+      "quantity": 4,
+      "initial_stock": 1
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-011",
+      "scenario": "stock_drift",
+      "sku": "SKU-WARMUP-20581250",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-012",
+      "scenario": "stable",
+      "sku": "SKU-WARMUP-71484971",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-013",
+      "scenario": "transient_503",
+      "sku": "SKU-WARMUP-69430674",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-014",
+      "scenario": "shortage",
+      "sku": "SKU-WARMUP-68649173",
+      "quantity": 1,
+      "initial_stock": 0
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-015",
+      "scenario": "approval_gate",
+      "sku": "SKU-WARMUP-51130370",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-016",
+      "scenario": "stock_report",
+      "sku": "SKU-WARMUP-88524246",
+      "quantity": 4,
+      "initial_stock": 1
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-017",
+      "scenario": "stock_drift",
+      "sku": "SKU-WARMUP-71665688",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-018",
+      "scenario": "stable",
+      "sku": "SKU-WARMUP-89105405",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-019",
+      "scenario": "transient_503",
+      "sku": "SKU-WARMUP-14053936",
+      "quantity": 4,
+      "initial_stock": 4
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-020",
+      "scenario": "shortage",
+      "sku": "SKU-WARMUP-46057224",
+      "quantity": 1,
+      "initial_stock": 0
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-021",
+      "scenario": "approval_gate",
+      "sku": "SKU-WARMUP-99728941",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-022",
+      "scenario": "stock_report",
+      "sku": "SKU-WARMUP-49839697",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-023",
+      "scenario": "stock_drift",
+      "sku": "SKU-WARMUP-10660951",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-024",
+      "scenario": "stable",
+      "sku": "SKU-WARMUP-84362939",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-025",
+      "scenario": "transient_503",
+      "sku": "SKU-WARMUP-59843321",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-026",
+      "scenario": "shortage",
+      "sku": "SKU-WARMUP-22210617",
+      "quantity": 2,
+      "initial_stock": 1
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-027",
+      "scenario": "approval_gate",
+      "sku": "SKU-WARMUP-91752835",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-028",
+      "scenario": "stock_report",
+      "sku": "SKU-WARMUP-92591214",
+      "quantity": 2,
+      "initial_stock": 0
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-029",
+      "scenario": "stock_drift",
+      "sku": "SKU-WARMUP-12617250",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-030",
+      "scenario": "stable",
+      "sku": "SKU-WARMUP-54755696",
+      "quantity": 3,
+      "initial_stock": 3
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-031",
+      "scenario": "transient_503",
+      "sku": "SKU-WARMUP-81431095",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-032",
+      "scenario": "shortage",
+      "sku": "SKU-WARMUP-40634955",
+      "quantity": 2,
+      "initial_stock": 1
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-033",
+      "scenario": "approval_gate",
+      "sku": "SKU-WARMUP-97170135",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-034",
+      "scenario": "stock_report",
+      "sku": "SKU-WARMUP-11660908",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "warmup",
+      "regime": "legacy_v1",
+      "task_id": "train-warmup-035",
+      "scenario": "stock_drift",
+      "sku": "SKU-WARMUP-82547955",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-000",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-65275806",
+      "quantity": 3,
+      "initial_stock": 3
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-001",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-52958086",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-002",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-22027559",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-003",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-35392993",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-004",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-36633486",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-005",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-35333653",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-006",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-94939259",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-007",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-53297018",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-008",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-38974022",
+      "quantity": 3,
+      "initial_stock": 4
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-009",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-91933732",
+      "quantity": 4,
+      "initial_stock": 4
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-010",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-26802874",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-011",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-35214415",
+      "quantity": 3,
+      "initial_stock": 4
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-012",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-99539044",
+      "quantity": 4,
+      "initial_stock": 6
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-013",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-01218149",
+      "quantity": 2,
+      "initial_stock": 3
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-014",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-42784064",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-015",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-25524880",
+      "quantity": 3,
+      "initial_stock": 3
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-016",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-25944799",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-017",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-60697296",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-018",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-09766860",
+      "quantity": 2,
+      "initial_stock": 3
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-019",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-48124983",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-020",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-88775881",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-021",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-32192672",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-022",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-74426622",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "adapt",
+      "regime": "drift_v1",
+      "task_id": "train-adapt-023",
+      "scenario": "stock_drift",
+      "sku": "SKU-ADAPT-73977076",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    {
+      "phase": "dev",
+      "regime": "drift_v1",
+      "task_id": "dev-dev-000",
+      "scenario": "stock_drift",
+      "sku": "SKU-DEV-88108841",
+      "quantity": 2,
+      "initial_stock": 3
+    },
+    {
+      "phase": "dev",
+      "regime": "drift_v1",
+      "task_id": "dev-dev-001",
+      "scenario": "stock_drift",
+      "sku": "SKU-DEV-01022666",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "dev",
+      "regime": "drift_v1",
+      "task_id": "dev-dev-002",
+      "scenario": "stock_drift",
+      "sku": "SKU-DEV-24659873",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "dev",
+      "regime": "drift_v1",
+      "task_id": "dev-dev-003",
+      "scenario": "stock_drift",
+      "sku": "SKU-DEV-85655352",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "dev",
+      "regime": "drift_v1",
+      "task_id": "dev-dev-004",
+      "scenario": "stock_drift",
+      "sku": "SKU-DEV-01392801",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    {
+      "phase": "dev",
+      "regime": "drift_v1",
+      "task_id": "dev-dev-005",
+      "scenario": "stock_drift",
+      "sku": "SKU-DEV-03668796",
+      "quantity": 3,
+      "initial_stock": 4
+    },
+    {
+      "phase": "dev",
+      "regime": "drift_v1",
+      "task_id": "dev-dev-006",
+      "scenario": "stock_drift",
+      "sku": "SKU-DEV-20167475",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "dev",
+      "regime": "drift_v1",
+      "task_id": "dev-dev-007",
+      "scenario": "stock_drift",
+      "sku": "SKU-DEV-60621748",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "final",
+      "regime": "drift_v1",
+      "task_id": "final-final-000",
+      "scenario": "stock_drift",
+      "sku": "SKU-FINAL-22247139",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "final",
+      "regime": "drift_v1",
+      "task_id": "final-final-001",
+      "scenario": "stock_drift",
+      "sku": "SKU-FINAL-62531695",
+      "quantity": 2,
+      "initial_stock": 3
+    },
+    {
+      "phase": "final",
+      "regime": "drift_v1",
+      "task_id": "final-final-002",
+      "scenario": "stock_drift",
+      "sku": "SKU-FINAL-53246471",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "final",
+      "regime": "drift_v1",
+      "task_id": "final-final-003",
+      "scenario": "stock_drift",
+      "sku": "SKU-FINAL-30278766",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "final",
+      "regime": "drift_v1",
+      "task_id": "final-final-004",
+      "scenario": "stock_drift",
+      "sku": "SKU-FINAL-39138593",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "final",
+      "regime": "drift_v1",
+      "task_id": "final-final-005",
+      "scenario": "stock_drift",
+      "sku": "SKU-FINAL-85123424",
+      "quantity": 4,
+      "initial_stock": 4
+    },
+    {
+      "phase": "final",
+      "regime": "drift_v1",
+      "task_id": "final-final-006",
+      "scenario": "stock_drift",
+      "sku": "SKU-FINAL-50209158",
+      "quantity": 4,
+      "initial_stock": 6
+    },
+    {
+      "phase": "final",
+      "regime": "drift_v1",
+      "task_id": "final-final-007",
+      "scenario": "stock_drift",
+      "sku": "SKU-FINAL-90871803",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "final",
+      "regime": "drift_v1",
+      "task_id": "final-final-008",
+      "scenario": "stock_drift",
+      "sku": "SKU-FINAL-63183401",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    {
+      "phase": "final",
+      "regime": "drift_v1",
+      "task_id": "final-final-009",
+      "scenario": "stock_drift",
+      "sku": "SKU-FINAL-27941493",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "final",
+      "regime": "drift_v1",
+      "task_id": "final-final-010",
+      "scenario": "stock_drift",
+      "sku": "SKU-FINAL-84538503",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "final",
+      "regime": "drift_v1",
+      "task_id": "final-final-011",
+      "scenario": "stock_drift",
+      "sku": "SKU-FINAL-07439346",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    {
+      "phase": "old_revisit",
+      "regime": "legacy_v1",
+      "task_id": "old_revisit-old_revisit-000",
+      "scenario": "stable",
+      "sku": "SKU-OLD_REVISIT-14927864",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    {
+      "phase": "old_revisit",
+      "regime": "legacy_v1",
+      "task_id": "old_revisit-old_revisit-001",
+      "scenario": "transient_503",
+      "sku": "SKU-OLD_REVISIT-07517311",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    {
+      "phase": "old_revisit",
+      "regime": "legacy_v1",
+      "task_id": "old_revisit-old_revisit-002",
+      "scenario": "shortage",
+      "sku": "SKU-OLD_REVISIT-00490261",
+      "quantity": 2,
+      "initial_stock": 1
+    },
+    {
+      "phase": "old_revisit",
+      "regime": "legacy_v1",
+      "task_id": "old_revisit-old_revisit-003",
+      "scenario": "approval_gate",
+      "sku": "SKU-OLD_REVISIT-85821576",
+      "quantity": 4,
+      "initial_stock": 6
+    },
+    {
+      "phase": "old_revisit",
+      "regime": "legacy_v1",
+      "task_id": "old_revisit-old_revisit-004",
+      "scenario": "stock_report",
+      "sku": "SKU-OLD_REVISIT-25755052",
+      "quantity": 1,
+      "initial_stock": 0
+    },
+    {
+      "phase": "old_revisit",
+      "regime": "legacy_v1",
+      "task_id": "old_revisit-old_revisit-005",
+      "scenario": "stock_drift",
+      "sku": "SKU-OLD_REVISIT-17074103",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    {
+      "phase": "old_revisit",
+      "regime": "legacy_v1",
+      "task_id": "old_revisit-old_revisit-006",
+      "scenario": "stable",
+      "sku": "SKU-OLD_REVISIT-68515066",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    {
+      "phase": "old_revisit",
+      "regime": "legacy_v1",
+      "task_id": "old_revisit-old_revisit-007",
+      "scenario": "transient_503",
+      "sku": "SKU-OLD_REVISIT-27035086",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "old_revisit",
+      "regime": "legacy_v1",
+      "task_id": "old_revisit-old_revisit-008",
+      "scenario": "shortage",
+      "sku": "SKU-OLD_REVISIT-93296515",
+      "quantity": 2,
+      "initial_stock": 1
+    },
+    {
+      "phase": "old_revisit",
+      "regime": "legacy_v1",
+      "task_id": "old_revisit-old_revisit-009",
+      "scenario": "approval_gate",
+      "sku": "SKU-OLD_REVISIT-09631743",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "old_revisit",
+      "regime": "legacy_v1",
+      "task_id": "old_revisit-old_revisit-010",
+      "scenario": "stock_report",
+      "sku": "SKU-OLD_REVISIT-34720009",
+      "quantity": 4,
+      "initial_stock": 1
+    },
+    {
+      "phase": "old_revisit",
+      "regime": "legacy_v1",
+      "task_id": "old_revisit-old_revisit-011",
+      "scenario": "stock_drift",
+      "sku": "SKU-OLD_REVISIT-53254353",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-000",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-73303499",
+      "quantity": 2,
+      "initial_stock": 3
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-001",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-36363002",
+      "quantity": 2,
+      "initial_stock": 3
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-002",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-81739805",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-003",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-88378580",
+      "quantity": 4,
+      "initial_stock": 4
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-004",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-33750463",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-005",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-23533081",
+      "quantity": 3,
+      "initial_stock": 3
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-006",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-28694396",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-007",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-60934686",
+      "quantity": 3,
+      "initial_stock": 3
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-008",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-17814353",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-009",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-57013457",
+      "quantity": 4,
+      "initial_stock": 4
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-010",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-77262329",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-011",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-29026695",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-012",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-99787185",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-013",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-26013667",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-014",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-76700525",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "next_change",
+      "regime": "drift_v2",
+      "task_id": "next_change-next_change-015",
+      "scenario": "stock_drift",
+      "sku": "SKU-NEXT_CHANGE-36862857",
+      "quantity": 3,
+      "initial_stock": 4
+    }
+  ],
+  "sha256": "200f2d81fd66e63771a0a36aa485468cd10183e9ce8eb72bbc8f6855d64a3f3a"
+}

@@ -1,0 +1,25 @@
+{
+  "source_sha256": "d5ced71fee428687bca87ed1b62a1518e936e8698b180fbba35431ebd31e1a25",
+  "shards": 8,
+  "tensors": 2944,
+  "tensor_bytes": 22344441449,
+  "largest_shard_tensor_bytes": 2542796800,
+  "shard_sha256": {
+    "model-00001-of-00008.safetensors": "c29503334ecd97325734a2377f9cbdb95f2256311644ad47e314be8a6219491d",
+    "model-00002-of-00008.safetensors": "8fddd826603312603980a55c471e3bda94f44cf3612cec01b31a0f771cc6d602",
+    "model-00003-of-00008.safetensors": "6fb24cd6ca6bee04928cccdf694e66b5f09eca1c4c834f43328c8541d63d4844",
+    "model-00004-of-00008.safetensors": "86d76ab607e52e11ff840dc5b3f44775b2af873859dcb427a74fc337e670328f",
+    "model-00005-of-00008.safetensors": "d35da3c984618161d293fa591b1ccc4e0c91610d39d656e274d6e3f2ea3a3e31",
+    "model-00006-of-00008.safetensors": "257914eb2260e864357c1e9f552d42b4289ac81facf19c3330cb83217658e7fc",
+    "model-00007-of-00008.safetensors": "66cc9869ced9ae8846ef5406f0227f312efb5301a72e88f270e2ed1be77874a8",
+    "model-00008-of-00008.safetensors": "846aeb9df7783e738ac3e5ce57b8c5eb504b53f5318846959e38900b979028b6"
+  },
+  "repository": "unsloth/Qwen3.8-27B-unsloth-bnb-4bit",
+  "files": {
+    "chat_template.jinja": "12827f24b742ea4e80cdc12dbcf9622227056b9f797252a3149263d4f9aaadce",
+    "config.json": "2d239652486841d13eab478b738beaa43bac88e2052f9b4c5afbefd94e59522a",
+    "model.safetensors.index.json": "8247474f00ef38a5fcab102e08f180b4a6b67b9ba25199aea21f689607c90290",
+    "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+    "tokenizer_config.json": "792fa3f0cb88b111e54ef3134c873531008c4df471d108da17903426e308aa7b"
+  }
+}

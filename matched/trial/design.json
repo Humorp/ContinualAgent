@@ -1,0 +1,109 @@
+{
+  "accumulation": 4,
+  "audit": "12/12 stock-exact test_new and retain every parent success on test_old. test_range descriptive only.",
+  "files": {
+    "2026110511_filtered.json": "b26029c61b61a057ec076858fe84761793bf3d293b240db871b3497dbb56f117",
+    "2026110511_original.json": "463c93004fea8520f56dc004116f81971aa3cd0b419f10158aa81c79e7c84df0",
+    "2026110511_rebuilt.json": "8852bc3623f24f393278d010f3878a653b475ea83fd17b82da9f028a24bcaca2",
+    "2026110512_filtered.json": "8a3e9d3c83c2a598699857098e85af53e57141d3366c95bcd5a660f382e820ff",
+    "2026110512_original.json": "e64db902466185f1089acef258b658f77fe83f3d203127584dd91de1cdcf7532",
+    "2026110512_rebuilt.json": "1ebb749e4eeb1447abcb30d2e4e5d5d4cdc62ea2b3c5639c911dd0d0210d6c52",
+    "2026110513_filtered.json": "858d0d3e51b9cdbaa633e007b0570076486855c5a40ce2264ad7981298241cb4",
+    "2026110513_original.json": "d7f6af9199f1af1d00910c5070d87fd7e17649a0af7911b4e9b627a7cb43d698",
+    "2026110513_rebuilt.json": "7c04c608449c9c1547974b333b19e3ffda724d8254d35699dc89bee9f998dcd6",
+    "panel.json": "689a790bca98769b822b17b5e8cebaa78951f5e36e220e0e48aea31ed2834f00"
+  },
+  "fits": [
+    {
+      "arm": "original",
+      "distinct": 60,
+      "name": "2026110511_original",
+      "new_episodes": 24,
+      "pool": 206,
+      "seed": 17,
+      "transfers": 2
+    },
+    {
+      "arm": "filtered",
+      "distinct": 51,
+      "name": "2026110511_filtered",
+      "new_episodes": 10,
+      "pool": 80,
+      "seed": 17,
+      "transfers": 0
+    },
+    {
+      "arm": "rebuilt",
+      "distinct": 54,
+      "name": "2026110511_rebuilt",
+      "new_episodes": 24,
+      "pool": 168,
+      "seed": 17,
+      "transfers": 0
+    },
+    {
+      "arm": "original",
+      "distinct": 53,
+      "name": "2026110512_original",
+      "new_episodes": 24,
+      "pool": 202,
+      "seed": 29,
+      "transfers": 2
+    },
+    {
+      "arm": "filtered",
+      "distinct": 53,
+      "name": "2026110512_filtered",
+      "new_episodes": 14,
+      "pool": 112,
+      "seed": 29,
+      "transfers": 0
+    },
+    {
+      "arm": "rebuilt",
+      "distinct": 53,
+      "name": "2026110512_rebuilt",
+      "new_episodes": 24,
+      "pool": 168,
+      "seed": 29,
+      "transfers": 0
+    },
+    {
+      "arm": "original",
+      "distinct": 58,
+      "name": "2026110513_original",
+      "new_episodes": 24,
+      "pool": 210,
+      "seed": 43,
+      "transfers": 8
+    },
+    {
+      "arm": "filtered",
+      "distinct": 36,
+      "name": "2026110513_filtered",
+      "new_episodes": 6,
+      "pool": 48,
+      "seed": 43,
+      "transfers": 0
+    },
+    {
+      "arm": "rebuilt",
+      "distinct": 55,
+      "name": "2026110513_rebuilt",
+      "new_episodes": 23,
+      "pool": 168,
+      "seed": 43,
+      "transfers": 0
+    }
+  ],
+  "gate": "8/8 stock-exact dev_new and retain every parent success on dev_old; at least one parent success required",
+  "lr": 0.0001,
+  "new_per_fit": 64,
+  "optimizer": "AdamW clip 1.0",
+  "panel_seed": 761452,
+  "parent": "c6eb2fdc5f6c6ddebdcc44a54ea91093bc0a4b4b73d014d216d1ef20cb5e1edd",
+  "replay_per_fit": 32,
+  "selection": "single final checkpoint per arm and block. No learning or external controls during evaluation.",
+  "success": "original simulator completion; stock-exact requires S_end=S_initial-q on reconciliation only",
+  "updates": 24
+}

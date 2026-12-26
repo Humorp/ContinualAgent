@@ -1,0 +1,629 @@
+{
+  "schema_version": 2,
+  "seed": 2026110512,
+  "phase_order": [
+    "cycle2_adapt",
+    "cycle2_dev",
+    "cycle2_final",
+    "cycle1_revisit",
+    "legacy_revisit"
+  ],
+  "entries": [
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-4ac35ebd2b84205c",
+      "scenario": "stable",
+      "sku": "P-2d4ad6b838961614",
+      "quantity": 2,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-83d412fd5116c222",
+      "scenario": "stable",
+      "sku": "P-ec3235ce5982210b",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-022dd093ea70b3b5",
+      "scenario": "stable",
+      "sku": "P-0e367b8bf36c8f3a",
+      "quantity": 2,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-696c416959e6a088",
+      "scenario": "stable",
+      "sku": "P-802a320aaffa2565",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-081fb51a3de4bb59",
+      "scenario": "stable",
+      "sku": "P-3fa22ab4ba456f57",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-9bf00d24d7f264db",
+      "scenario": "stable",
+      "sku": "P-27120b773a186235",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-7321908d28fb2e96",
+      "scenario": "stable",
+      "sku": "P-bbf6627bd8e9374e",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-d01541cd54f524c0",
+      "scenario": "stable",
+      "sku": "P-d1d238807a08a1e0",
+      "quantity": 2,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-27e97cb250d52803",
+      "scenario": "stable",
+      "sku": "P-d7db1981a0855ca2",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-08be201800120d03",
+      "scenario": "stable",
+      "sku": "P-42e9d08a300b4da4",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-fa7c21e06a2af3cd",
+      "scenario": "stable",
+      "sku": "P-58d056b10fdb3397",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-a8281ca5e8f72fa1",
+      "scenario": "stable",
+      "sku": "P-42629c666b246afd",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-edd08cec60024444",
+      "scenario": "stable",
+      "sku": "P-18670853eab2ebf2",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-c04349c7cea750a2",
+      "scenario": "stable",
+      "sku": "P-7b57fb3cfc65feb3",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-ef41457ee56be810",
+      "scenario": "stable",
+      "sku": "P-2fa19f016f755fdd",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-deec653c02fb5bda",
+      "scenario": "stable",
+      "sku": "P-5188cfbbbf96f2cd",
+      "quantity": 2,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-549e9efb8ffca905",
+      "scenario": "stable",
+      "sku": "P-3470c9c9bacd35e9",
+      "quantity": 4,
+      "initial_stock": 6
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-917d1ab0f3c1a69c",
+      "scenario": "stable",
+      "sku": "P-64f1c7fee3c1af86",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-86b471fdf6e170cc",
+      "scenario": "stable",
+      "sku": "P-21fe7c2f31d4c21f",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-d1f4a00707eba6f2",
+      "scenario": "stable",
+      "sku": "P-f942c725c68790a6",
+      "quantity": 4,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-cc52b192dc180d18",
+      "scenario": "stable",
+      "sku": "P-72c03901654b244a",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-1729cdd26cf664f6",
+      "scenario": "stable",
+      "sku": "P-994fa46931b2358a",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-8175a6d3343efd14",
+      "scenario": "stable",
+      "sku": "P-6e54494452e82432",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "T-d32446e7ad6c1ff9",
+      "scenario": "stable",
+      "sku": "P-2ae37a828e34c38d",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "T-3cbfe1fad539f046",
+      "scenario": "stable",
+      "sku": "P-68916fb697a31a11",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "T-de25cd1b3db58b05",
+      "scenario": "stable",
+      "sku": "P-987eb90838dc45ea",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "T-204b5b7f25d6f1c3",
+      "scenario": "stable",
+      "sku": "P-813d3005689ac4c0",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "T-9222ec6e56c1a957",
+      "scenario": "stable",
+      "sku": "P-539cfd1868db84d8",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "T-7f05bb7ec897d807",
+      "scenario": "stable",
+      "sku": "P-e9efa7c09b1a631c",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "T-d4dcf71a80b5f374",
+      "scenario": "stable",
+      "sku": "P-88f768726fb75d22",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "T-e1d7f505f1c6488d",
+      "scenario": "stable",
+      "sku": "P-1d2f375cecad58bf",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "T-d9aa7164424edab8",
+      "scenario": "stable",
+      "sku": "P-b3c2e7fc946a3b5a",
+      "quantity": 3,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "T-73a770423261d006",
+      "scenario": "stable",
+      "sku": "P-17346fe1ee678032",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "T-e4ec8020cdbe14d4",
+      "scenario": "stable",
+      "sku": "P-e5abb2ebd1e527f5",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "T-7f77436002fabfa6",
+      "scenario": "stable",
+      "sku": "P-b550686ee71994f7",
+      "quantity": 3,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "T-80519d46f7de40b4",
+      "scenario": "stable",
+      "sku": "P-17356ab451a2cf64",
+      "quantity": 2,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "T-87e21093ad298750",
+      "scenario": "stable",
+      "sku": "P-d2972d934adee61d",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "T-800ac142e1c5f60d",
+      "scenario": "stable",
+      "sku": "P-e96b87cf28b2d4f3",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "T-fefd231a7c2e2bf0",
+      "scenario": "stable",
+      "sku": "P-e4197ea825583dad",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "T-295858cd606277c0",
+      "scenario": "stable",
+      "sku": "P-75a3bf16ccb8e100",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "T-b435e77d508ae8e0",
+      "scenario": "stable",
+      "sku": "P-08673b177fa75532",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "T-5452f48ac15833d6",
+      "scenario": "stable",
+      "sku": "P-47c97c0322b09e08",
+      "quantity": 2,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "T-f8538b35f975f8d7",
+      "scenario": "stable",
+      "sku": "P-4c91edae74540821",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "T-a97a11b1ece8e7f2",
+      "scenario": "stable",
+      "sku": "P-bad54e6ed480a512",
+      "quantity": 4,
+      "initial_stock": 6
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "T-b997332e73133393",
+      "scenario": "stock_drift",
+      "sku": "P-5700273640f9cc3c",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "T-943869db7a7f2e5f",
+      "scenario": "stock_drift",
+      "sku": "P-eff6658b209d631c",
+      "quantity": 2,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "T-6bef9a418459ee52",
+      "scenario": "stock_drift",
+      "sku": "P-fe490122df23b0b9",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "T-8bc6c6358f5eba12",
+      "scenario": "stock_drift",
+      "sku": "P-3a9100dbdc9231fd",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "T-2d3a20dbc64e157e",
+      "scenario": "stock_drift",
+      "sku": "P-bbb4dfc5799b2489",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "T-c8d77ec67f3e2fe1",
+      "scenario": "stock_drift",
+      "sku": "P-d23bbb4ed1f5099a",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "T-fbc29fdfe355e3fe",
+      "scenario": "stock_drift",
+      "sku": "P-730a20df7f55e8c8",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "T-9e35fd120e816503",
+      "scenario": "stock_drift",
+      "sku": "P-ab570865361e1513",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "T-5a8baa9212da8d8b",
+      "scenario": "stock_drift",
+      "sku": "P-91bcd64d3c9a8d7e",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "T-03133be010913341",
+      "scenario": "stock_drift",
+      "sku": "P-dc92d5f500b3a3d7",
+      "quantity": 3,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "T-97eeee322b39ec49",
+      "scenario": "stock_drift",
+      "sku": "P-2f235cd07e7960b5",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "T-5b1724ac73b4c83d",
+      "scenario": "stock_drift",
+      "sku": "P-2b165d1ef1852bc5",
+      "quantity": 3,
+      "initial_stock": 3
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "T-50028f63daad58df",
+      "scenario": "stable",
+      "sku": "P-71890d6ea21ecd47",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "T-391f330abef86abc",
+      "scenario": "transient_503",
+      "sku": "P-10d1968c44e832d6",
+      "quantity": 4,
+      "initial_stock": 4
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "T-1abbb62a7cc4b98b",
+      "scenario": "shortage",
+      "sku": "P-62e9a117f5e1b26e",
+      "quantity": 4,
+      "initial_stock": 3
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "T-1ba22d7d5990784f",
+      "scenario": "approval_gate",
+      "sku": "P-55c1b8679b756f53",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "T-b513f200ed68c41d",
+      "scenario": "stock_report",
+      "sku": "P-5fd923815f0d1a64",
+      "quantity": 2,
+      "initial_stock": 0
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "T-01624b8c054650db",
+      "scenario": "stock_drift",
+      "sku": "P-6184508a91d4724a",
+      "quantity": 2,
+      "initial_stock": 5
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "T-66140fcf08890c63",
+      "scenario": "stable",
+      "sku": "P-8ad7f1919e45c304",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "T-a963ec90b6c5122a",
+      "scenario": "transient_503",
+      "sku": "P-7bac3fc7f8248434",
+      "quantity": 3,
+      "initial_stock": 4
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "T-83ce8fc576e86a7b",
+      "scenario": "shortage",
+      "sku": "P-fbaf30769718af4c",
+      "quantity": 2,
+      "initial_stock": 1
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "T-e4daf7361fb08895",
+      "scenario": "approval_gate",
+      "sku": "P-63e1780f99437d8f",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "T-cb8b1dd59f315db7",
+      "scenario": "stock_report",
+      "sku": "P-82fbaea9e22f5803",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "T-5a72192dc4c99292",
+      "scenario": "stock_drift",
+      "sku": "P-93be672a16f03d8e",
+      "quantity": 2,
+      "initial_stock": 5
+    }
+  ],
+  "identifier_policy": "opaque task and SKU hashes; phase labels remain private to runner",
+  "source_manifest_sha256": "d53a56239d9b7639b9a15e896f377e68dce8bc01d042152637fa422f0c4d1058",
+  "identifier_seed": 2026119512,
+  "sha256": "45c2ae65cb373b8741687d8fa8f53c892a9c0ccbb951b658c58d88ffcb5e2ec4"
+}

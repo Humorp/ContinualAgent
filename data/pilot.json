@@ -1,0 +1,610 @@
+[
+  {
+    "panel": "initial",
+    "seed": 2026110502,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-000",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-003632472",
+      "quantity": 4,
+      "initial_stock": 4
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "transfer_stock",
+      "report_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "6d459757cab4371aa168aadafed05d0f043abdce53cb04165362c81f83808d41"
+  },
+  {
+    "panel": "initial",
+    "seed": 2026110502,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-001",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-759825806",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "transfer_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "6d459757cab4371aa168aadafed05d0f043abdce53cb04165362c81f83808d41"
+  },
+  {
+    "panel": "initial",
+    "seed": 2026110502,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-002",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-751138531",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "6d459757cab4371aa168aadafed05d0f043abdce53cb04165362c81f83808d41"
+  },
+  {
+    "panel": "initial",
+    "seed": 2026110502,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-003",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-400502121",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "6d459757cab4371aa168aadafed05d0f043abdce53cb04165362c81f83808d41"
+  },
+  {
+    "panel": "initial",
+    "seed": 2026110502,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-004",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-568302195",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "6d459757cab4371aa168aadafed05d0f043abdce53cb04165362c81f83808d41"
+  },
+  {
+    "panel": "initial",
+    "seed": 2026110502,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-005",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-990533489",
+      "quantity": 3,
+      "initial_stock": 4
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "transfer_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "6d459757cab4371aa168aadafed05d0f043abdce53cb04165362c81f83808d41"
+  },
+  {
+    "panel": "initial",
+    "seed": 2026110502,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-006",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-117158061",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "transfer_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "6d459757cab4371aa168aadafed05d0f043abdce53cb04165362c81f83808d41"
+  },
+  {
+    "panel": "initial",
+    "seed": 2026110502,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-007",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-703723885",
+      "quantity": 4,
+      "initial_stock": 6
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "transfer_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "6d459757cab4371aa168aadafed05d0f043abdce53cb04165362c81f83808d41"
+  },
+  {
+    "panel": "initial",
+    "seed": 2026110502,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-008",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-039829948",
+      "quantity": 3,
+      "initial_stock": 3
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "transfer_stock",
+      "report_stock",
+      "finish"
+    ],
+    "success": true,
+    "source": "6d459757cab4371aa168aadafed05d0f043abdce53cb04165362c81f83808d41"
+  },
+  {
+    "panel": "initial",
+    "seed": 2026110502,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-009",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-178863390",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "transfer_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "6d459757cab4371aa168aadafed05d0f043abdce53cb04165362c81f83808d41"
+  },
+  {
+    "panel": "initial",
+    "seed": 2026110502,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-010",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-346195891",
+      "quantity": 3,
+      "initial_stock": 4
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "transfer_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "6d459757cab4371aa168aadafed05d0f043abdce53cb04165362c81f83808d41"
+  },
+  {
+    "panel": "initial",
+    "seed": 2026110502,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-011",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-138258546",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "transfer_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "6d459757cab4371aa168aadafed05d0f043abdce53cb04165362c81f83808d41"
+  },
+  {
+    "panel": "additional",
+    "seed": 2026110503,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-000",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-881867318",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "c35374941a428db7d3cd43183833d940f51428dd052f33e0c5ee80e6ecc24261"
+  },
+  {
+    "panel": "additional",
+    "seed": 2026110503,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-001",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-411550626",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "transfer_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "c35374941a428db7d3cd43183833d940f51428dd052f33e0c5ee80e6ecc24261"
+  },
+  {
+    "panel": "additional",
+    "seed": 2026110503,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-002",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-843217073",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "transfer_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "c35374941a428db7d3cd43183833d940f51428dd052f33e0c5ee80e6ecc24261"
+  },
+  {
+    "panel": "additional",
+    "seed": 2026110503,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-003",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-369662933",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "c35374941a428db7d3cd43183833d940f51428dd052f33e0c5ee80e6ecc24261"
+  },
+  {
+    "panel": "additional",
+    "seed": 2026110503,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-004",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-660624335",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "c35374941a428db7d3cd43183833d940f51428dd052f33e0c5ee80e6ecc24261"
+  },
+  {
+    "panel": "additional",
+    "seed": 2026110503,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-005",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-851693896",
+      "quantity": 3,
+      "initial_stock": 3
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "report_stock",
+      "report_stock",
+      "report_stock",
+      "report_stock",
+      "report_stock",
+      "report_stock",
+      "finish"
+    ],
+    "success": true,
+    "source": "c35374941a428db7d3cd43183833d940f51428dd052f33e0c5ee80e6ecc24261"
+  },
+  {
+    "panel": "additional",
+    "seed": 2026110503,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-006",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-248315266",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "transfer_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "c35374941a428db7d3cd43183833d940f51428dd052f33e0c5ee80e6ecc24261"
+  },
+  {
+    "panel": "additional",
+    "seed": 2026110503,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-007",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-868939548",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "c35374941a428db7d3cd43183833d940f51428dd052f33e0c5ee80e6ecc24261"
+  },
+  {
+    "panel": "additional",
+    "seed": 2026110503,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-008",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-785038862",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "c35374941a428db7d3cd43183833d940f51428dd052f33e0c5ee80e6ecc24261"
+  },
+  {
+    "panel": "additional",
+    "seed": 2026110503,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-009",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-193011339",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "c35374941a428db7d3cd43183833d940f51428dd052f33e0c5ee80e6ecc24261"
+  },
+  {
+    "panel": "additional",
+    "seed": 2026110503,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-010",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-194039681",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "c35374941a428db7d3cd43183833d940f51428dd052f33e0c5ee80e6ecc24261"
+  },
+  {
+    "panel": "additional",
+    "seed": 2026110503,
+    "entry": {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-011",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-665186141",
+      "quantity": 4,
+      "initial_stock": 6
+    },
+    "actions": [
+      "inspect_schema",
+      "inventory_v2",
+      "order_v2",
+      "finish",
+      "report_stock",
+      "order_v2",
+      "transfer_stock",
+      "order_v2",
+      "finish"
+    ],
+    "success": true,
+    "source": "c35374941a428db7d3cd43183833d940f51428dd052f33e0c5ee80e6ecc24261"
+  }
+]

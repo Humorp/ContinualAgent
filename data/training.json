@@ -1,0 +1,77 @@
+{
+  "2026110511": {
+    "seed": 17,
+    "epochs": 1,
+    "lr": 0.0001,
+    "updates": 77,
+    "trainable_parameters": 942080,
+    "accumulation": 4,
+    "examples": 306,
+    "data_sha256": "1720e797ef79b294c4ce38ac748fd58b2243766de9b241ce3129395f8da721f7",
+    "approved": false,
+    "sources": {
+      "baseline": "69827615e465a0695925ad289c8a22f32190e920ad25187eff8de0418b04a6d6",
+      "exploration": "7e9a03ff37fe563226c07b7c3dcfe3738a6b5eae0996560ea4108c9f10cb5ada",
+      "jitrl": "9f39ebef353c1c976ade21dcb6d77eecd1b390da4183bbb94ea383ed55719252",
+      "parent_dev": "1fba41582147832211a6f3af64b523071d0a2b936e96f43b9bb0e8d1cb5a343d",
+      "parent_memory_dev": "c680af45dfd3209d769adfdbf606c8c4782f716c5e34d5c5a406b8e97d13db4b",
+      "child_dev": "c3e378810a53911895359a0e53859eb52bbd7c1533856c4c310d909246b1b43f",
+      "child_old_dev": "5521fb43fd062ebbf7c3ce368e3a72350af28f9b7feb9b81d879d03f29efaf91",
+      "parent_final": "bae3caf6f469e7765f0c9a9f67b967ef2002207d111a8077913d61e672621170",
+      "parent_memory_final": "5ccc5d35fb011a9adb5e2bbf14de8ccea06b0c807580568e50b6e31072bdf11d",
+      "child_final": "903da30d794091ed1e4e13c2b42d54551bdfe6ca78150de14d53301f4daed0d0",
+      "opaque_final": "8b1b61f3069a68db23e188ac97c02833b3ae247aca7d99c641fd5746c6087e80",
+      "child_memory_final": "acc232e8ad543be92c40e789ced9fdf6c55c260e1fbe419c84f1cef89c84ee65"
+    }
+  },
+  "2026110512": {
+    "seed": 29,
+    "epochs": 1,
+    "lr": 0.0001,
+    "updates": 76,
+    "trainable_parameters": 942080,
+    "accumulation": 4,
+    "examples": 302,
+    "data_sha256": "e8d499d94cd2fdb75c37547780aac1dcd85fc6dd3dac763d4b0cc9ae093200fc",
+    "approved": true,
+    "sources": {
+      "baseline": "11361e2ee8b8f6404146235c57ca6b6bb5b507964859fd84fe459e2f640b7b0c",
+      "exploration": "3d6ab609b3ce924e37f19fcf0e9b50f8d691a71048d6a74e1de2811e1e0908fc",
+      "jitrl": "53a7fe65e3b5e438224d0a28e786b31bcbd04dcdf12b230d2ac80267d8e5eac9",
+      "parent_dev": "5a0a2c4f17f348e3492c621c99a79632bfd6241abb90269d24441eb31fab080e",
+      "parent_memory_dev": "3ed7cdb31663a3ea2362b13f683f639d75d4d40cd852a151ac97df44c51a6922",
+      "child_dev": "13c669cec3865d7f2c7da752a5e1b087e2741991b1e1d3c9950e282437d66210",
+      "child_old_dev": "322a8cfc6e28ace6e45a5f6cd6833d93fdb800b2c70f83a5f56206f8dbf80989",
+      "parent_final": "106b79a8f6a9097611295bcc3c95f0f711fa1c69bf0c5250817d058ddf3f8ce9",
+      "parent_memory_final": "df9bf963d0b3e46d2d8c398043fe3aebaa4f9af1bf3a48fdc09c26272b919e62",
+      "child_final": "46e70d1b4de5a9816f3d18e6b4a961e171ae352c96c4760b83d2d1e897dcc8cd",
+      "opaque_final": "cc5cf9b5d57a2afefc01ba0ecf070bdb98b070dded38a146a656c5bf1ced6a6d",
+      "child_memory_final": "08a2db9fc31054ea70e5315601f265d95cc84691424f49d36d2ed93f58df22b5"
+    }
+  },
+  "2026110513": {
+    "seed": 43,
+    "epochs": 1,
+    "lr": 0.0001,
+    "updates": 78,
+    "trainable_parameters": 942080,
+    "accumulation": 4,
+    "examples": 310,
+    "data_sha256": "0f04e785ddd23998dd0663785e931eac96c1be3e8b469916b7e5e59ca27f279b",
+    "approved": true,
+    "sources": {
+      "baseline": "698c9689f5f6039a5993b52761f87f14629391b6bd7584c0caa76b5d7d6a0918",
+      "exploration": "3685b3b0ebd7373871ff0f12cfc8a70b441cb5e059e8b2983c5eed49a03ea270",
+      "jitrl": "7eb631cebc065048f202e0b3ad543df6213bc144fae8eab218690fcfc08135bc",
+      "parent_dev": "22b4f15191abc4528d0049bcf5124265fd5d89e8bb61b4641f054c3299118130",
+      "parent_memory_dev": "9f1a2b4e3946fd2e942966976a2e73d9f237edbb2ac3f5b562dc720c5aa33ee6",
+      "child_dev": "ebe93a16c9093e038bb5e66878c50a6895e8b1a4a1d86798d8d983f40efea840",
+      "child_old_dev": "44ab25967fad53f0afa633425859ea68e4afe4f3d582737d513aec593adda1f4",
+      "parent_final": "3385b9d5fc65beb7d7cd1fc6a7c8522034de66b9ea09b8668307b9da5f947e1d",
+      "parent_memory_final": "dc702b22cd12d4e83997950f768bd901b50c788b3e92bdf5f17ae6882e10b2a3",
+      "child_final": "93cc19273c1c26edd7f827f0dd0f8593df822181bb818c2143342139cc501cce",
+      "opaque_final": "f11504cc1c2eee6f68eb1499b738f8531b6938abfffd813cc90b8b1958ca0551",
+      "child_memory_final": "0be2f3417863e07af7d02b3ef0ff5943e4b016669f3db58d6ea738a02afb3028"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+arm,n_models,dev_new_n,dev_new_ok,dev_new_exact,dev_new_low_exact,dev_new_transfers,dev_new_triggers,dev_new_direct,dev_new_calls,test_new_n,test_new_ok,test_new_exact,test_new_low_exact,test_new_transfers,test_new_triggers,test_new_direct,test_new_calls,test_range_n,test_range_ok,test_range_exact,test_range_low_exact,test_range_transfers,test_range_triggers,test_range_direct,test_range_calls,dev_old_n,dev_old_ok,dev_old_parent,dev_old_retained,test_old_n,test_old_ok,test_old_parent,test_old_retained,gate,audit,false_accept
+parent,1,8,0,0,0,4,8,0,96,12,0,0,0,6,12,0,144,8,0,0,0,4,8,0,96,5,5,5,5,10,10,10,10,0,0,0
+original,3,24,19,9,0,12,24,8,245,36,27,17,2,15,36,12,375,24,20,13,3,9,24,9,254,15,15,15,15,30,30,30,30,0,0,0
+filtered,3,24,20,11,0,12,24,2,237,36,31,17,0,17,36,6,358,24,20,12,1,11,24,5,246,15,15,15,15,30,30,30,30,0,0,0
+rebuilt,3,24,24,24,12,0,24,24,144,36,36,36,18,0,36,36,216,24,21,21,10,0,21,21,135,15,15,15,15,30,29,30,29,3,2,1

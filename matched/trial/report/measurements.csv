@@ -1,0 +1,11 @@
+name,arm,dev_new_n,dev_new_ok,dev_new_exact,dev_new_low_exact,dev_new_transfers,dev_new_triggers,dev_new_direct,dev_new_calls,test_new_n,test_new_ok,test_new_exact,test_new_low_exact,test_new_transfers,test_new_triggers,test_new_direct,test_new_calls,test_range_n,test_range_ok,test_range_exact,test_range_low_exact,test_range_transfers,test_range_triggers,test_range_direct,test_range_calls,dev_old_n,dev_old_ok,dev_old_parent,dev_old_retained,test_old_n,test_old_ok,test_old_parent,test_old_retained,gate,audit,false_accept
+parent,parent,8,0,0,0,4,8,0,96,12,0,0,0,6,12,0,144,8,0,0,0,4,8,0,96,5,5,5,5,10,10,10,10,False,False,False
+2026110511_original,original,8,6,3,0,4,8,0,81,12,10,6,0,6,12,0,118,8,7,4,1,3,8,3,79,5,5,5,5,10,10,10,10,False,False,False
+2026110511_filtered,filtered,8,6,3,0,4,8,0,81,12,9,5,0,6,12,0,121,8,5,3,0,4,8,0,83,5,5,5,5,10,10,10,10,False,False,False
+2026110511_rebuilt,rebuilt,8,8,8,4,0,8,8,48,12,12,12,6,0,12,12,72,8,6,6,3,0,6,6,42,5,5,5,5,10,10,10,10,True,True,False
+2026110512_original,original,8,8,4,0,4,8,8,80,12,11,8,2,3,12,12,128,8,8,6,2,2,8,6,89,5,5,5,5,10,10,10,10,False,False,False
+2026110512_filtered,filtered,8,7,4,0,4,8,2,78,12,11,6,0,5,12,6,121,8,8,5,1,3,8,5,83,5,5,5,5,10,10,10,10,False,False,False
+2026110512_rebuilt,rebuilt,8,8,8,4,0,8,8,48,12,12,12,6,0,12,12,72,8,8,8,4,0,8,8,48,5,5,5,5,10,9,10,9,True,False,True
+2026110513_original,original,8,5,2,0,4,8,0,84,12,6,3,0,6,12,0,129,8,5,3,0,4,8,0,86,5,5,5,5,10,10,10,10,False,False,False
+2026110513_filtered,filtered,8,7,4,0,4,8,0,78,12,11,6,0,6,12,0,116,8,7,4,0,4,8,0,80,5,5,5,5,10,10,10,10,False,False,False
+2026110513_rebuilt,rebuilt,8,8,8,4,0,8,8,48,12,12,12,6,0,12,12,72,8,7,7,3,0,7,7,45,5,5,5,5,10,10,10,10,True,True,False

@@ -1,0 +1,626 @@
+{
+  "schema_version": 2,
+  "seed": 2026110512,
+  "phase_order": [
+    "cycle2_adapt",
+    "cycle2_dev",
+    "cycle2_final",
+    "cycle1_revisit",
+    "legacy_revisit"
+  ],
+  "entries": [
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-000",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-582071654",
+      "quantity": 2,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-001",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-571128466",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-002",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-964073897",
+      "quantity": 2,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-003",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-796769669",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-004",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-737614021",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-005",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-921325753",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-006",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-519098874",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-007",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-719740573",
+      "quantity": 2,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-008",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-514975474",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-009",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-873584356",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-010",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-102174929",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-011",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-944093168",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-012",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-218738533",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-013",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-740676445",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-014",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-566332094",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-015",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-516133808",
+      "quantity": 2,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-016",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-731033060",
+      "quantity": 4,
+      "initial_stock": 6
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-017",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-885760405",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-018",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-612115386",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-019",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-165944902",
+      "quantity": 4,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-020",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-566631148",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-021",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-797834311",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-022",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-261758451",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_adapt",
+      "regime": "reconcile_v2",
+      "task_id": "train-cycle2-023",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_ADAPT-815571343",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_dev-000",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_DEV-067919243",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_dev-001",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_DEV-608077033",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_dev-002",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_DEV-077467367",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_dev-003",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_DEV-269397372",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_dev-004",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_DEV-284555663",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_dev-005",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_DEV-037907518",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_dev-006",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_DEV-389439064",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_dev",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_dev-007",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_DEV-894657159",
+      "quantity": 3,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-000",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-032720687",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-001",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-139928025",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-002",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-449349952",
+      "quantity": 3,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-003",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-949520390",
+      "quantity": 2,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-004",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-293093730",
+      "quantity": 1,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-005",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-029617654",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-006",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-134438374",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-007",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-692275992",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-008",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-942402784",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-009",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-280087973",
+      "quantity": 2,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-010",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-558994106",
+      "quantity": 3,
+      "initial_stock": 6
+    },
+    {
+      "phase": "cycle2_final",
+      "regime": "reconcile_v2",
+      "task_id": "cycle2_final-011",
+      "scenario": "stable",
+      "sku": "SKU-C2-CYCLE2_FINAL-340078681",
+      "quantity": 4,
+      "initial_stock": 6
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "cycle1_revisit-000",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-CYCLE1_REVISIT-601666447",
+      "quantity": 1,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "cycle1_revisit-001",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-CYCLE1_REVISIT-934662680",
+      "quantity": 2,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "cycle1_revisit-002",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-CYCLE1_REVISIT-948721760",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "cycle1_revisit-003",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-CYCLE1_REVISIT-618598632",
+      "quantity": 4,
+      "initial_stock": 7
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "cycle1_revisit-004",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-CYCLE1_REVISIT-879178262",
+      "quantity": 2,
+      "initial_stock": 2
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "cycle1_revisit-005",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-CYCLE1_REVISIT-049213516",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "cycle1_revisit-006",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-CYCLE1_REVISIT-014607654",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "cycle1_revisit-007",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-CYCLE1_REVISIT-064043369",
+      "quantity": 2,
+      "initial_stock": 4
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "cycle1_revisit-008",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-CYCLE1_REVISIT-545994600",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "cycle1_revisit-009",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-CYCLE1_REVISIT-632798197",
+      "quantity": 3,
+      "initial_stock": 3
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "cycle1_revisit-010",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-CYCLE1_REVISIT-069488758",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "cycle1_revisit",
+      "regime": "drift_v2",
+      "task_id": "cycle1_revisit-011",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-CYCLE1_REVISIT-723655129",
+      "quantity": 3,
+      "initial_stock": 3
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "legacy_revisit-000",
+      "scenario": "stable",
+      "sku": "SKU-C2-LEGACY_REVISIT-681063364",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "legacy_revisit-001",
+      "scenario": "transient_503",
+      "sku": "SKU-C2-LEGACY_REVISIT-207938200",
+      "quantity": 4,
+      "initial_stock": 4
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "legacy_revisit-002",
+      "scenario": "shortage",
+      "sku": "SKU-C2-LEGACY_REVISIT-329861642",
+      "quantity": 4,
+      "initial_stock": 3
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "legacy_revisit-003",
+      "scenario": "approval_gate",
+      "sku": "SKU-C2-LEGACY_REVISIT-887971083",
+      "quantity": 3,
+      "initial_stock": 5
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "legacy_revisit-004",
+      "scenario": "stock_report",
+      "sku": "SKU-C2-LEGACY_REVISIT-752858311",
+      "quantity": 2,
+      "initial_stock": 0
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "legacy_revisit-005",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-LEGACY_REVISIT-236318890",
+      "quantity": 2,
+      "initial_stock": 5
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "legacy_revisit-006",
+      "scenario": "stable",
+      "sku": "SKU-C2-LEGACY_REVISIT-496427849",
+      "quantity": 4,
+      "initial_stock": 5
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "legacy_revisit-007",
+      "scenario": "transient_503",
+      "sku": "SKU-C2-LEGACY_REVISIT-357075791",
+      "quantity": 3,
+      "initial_stock": 4
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "legacy_revisit-008",
+      "scenario": "shortage",
+      "sku": "SKU-C2-LEGACY_REVISIT-230513724",
+      "quantity": 2,
+      "initial_stock": 1
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "legacy_revisit-009",
+      "scenario": "approval_gate",
+      "sku": "SKU-C2-LEGACY_REVISIT-153946773",
+      "quantity": 1,
+      "initial_stock": 3
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "legacy_revisit-010",
+      "scenario": "stock_report",
+      "sku": "SKU-C2-LEGACY_REVISIT-527831331",
+      "quantity": 1,
+      "initial_stock": 1
+    },
+    {
+      "phase": "legacy_revisit",
+      "regime": "legacy_v1",
+      "task_id": "legacy_revisit-011",
+      "scenario": "stock_drift",
+      "sku": "SKU-C2-LEGACY_REVISIT-465620783",
+      "quantity": 2,
+      "initial_stock": 5
+    }
+  ],
+  "sha256": "d53a56239d9b7639b9a15e896f377e68dce8bc01d042152637fa422f0c4d1058"
+}
