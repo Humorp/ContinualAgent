@@ -2,6 +2,8 @@
 
 [中文说明](README.zh-CN.md) · [Experiment design](EXPERIMENTS.md) · [Results by model](matched/six_arm_report/measurements.csv) · [MIT license](LICENSE)
 
+[Software archive v1.0.0](https://doi.org/10.5281/zenodo.25661428) · [Release notes](https://github.com/Humorp/ContinualAgent/releases/tag/v1.0.0)
+
 **When can a tool agent stop consulting episodic memory after LoRA training?** ContinualAgent tests that question in a simulated order service. An agent can finish an order and still leave the wrong number of items in stock. This repository lets you replay those decisions, change the training examples and check which skills survive when memory is switched off.
 
 Suppose an order takes 3 items from a stock of 5. The service asks for a stock report before it will close the order. An agent that transfers more items into inventory and then reports the new count can get a success response. The correct final stock for this task is **2**. A verifier that checks only the response would reward the unnecessary transfer.
@@ -48,5 +50,9 @@ Each row pools three fits on the same 12 primary orders, 10 older cases and 8 sm
 To try another policy, implement a Python function that accepts a public observation and returns an action name. From the repository root, run `python -B challenge.py --policy my_policy:choose` for a function named `choose` in `my_policy.py`. Run `python -B challenge.py` for the built-in controls. See [the protocol](EXPERIMENTS.md) for split and scoring details.
 
 ## Attribution and license
+
+For the code and recorded decisions used in this study, cite Shang, K. (2026). *ContinualAgent: Auditing Episodic Memory Retirement in Tool Agents* (v1.0.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25661428](https://doi.org/10.5281/zenodo.25661428)
+
+The [release](https://github.com/Humorp/ContinualAgent/tree/v1.0.0) differs from the manuscript's snapshot `b01337d` only in `CITATION.cff`. To replay that release, run `git switch --detach v1.0.0` in a fresh clone before running `python -B verify.py`.
 
 The episodic controller implements ideas from [JitRL](https://arxiv.org/abs/2601.18510) in a custom simulator. The [authors' implementation](https://github.com/liushiliushi/JitRL) is a separate project. This repository's code and accompanying documentation are available under the [MIT License](LICENSE). External models and dependencies retain their own terms.

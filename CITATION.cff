@@ -6,6 +6,8 @@ authors:
   - given-names: "Kai"
     family-names: "Shang"
 version: "1.0.0"
+date-released: "2026-12-26"
+doi: "10.5281/zenodo.25661428"
 repository-code: "https://github.com/Humorp/ContinualAgent"
 license: MIT
 keywords:

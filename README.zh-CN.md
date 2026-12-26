@@ -2,6 +2,8 @@
 
 [English](README.md) · [实验设计](EXPERIMENTS.md) · [各模型结果](matched/six_arm_report/measurements.csv) · [MIT 许可](LICENSE)
 
+[软件归档 v1.0.0](https://doi.org/10.5281/zenodo.25661428) · [发布说明](https://github.com/Humorp/ContinualAgent/releases/tag/v1.0.0)
+
 **工具型智能体把经验学进 LoRA 之后，什么时候可以停用外部记忆？** 这个项目用模拟订单服务检验三个问题。模型能否在规则变化后借助经验完成订单，能否在关闭记忆后独立完成同类任务，以及学习新规则后能否保留旧能力。
 
 假设仓库有 5 件商品，订单需要 3 件。新规则要求智能体在结束订单前上报库存。智能体如果先额外调货，再如实上报，也可能收到成功响应。但这笔订单无需调货，最终库存应当是 **2 件**。如果只看接口是否返回成功，训练程序就可能把多余的调货动作当成正确示范。
@@ -43,5 +45,13 @@ python -B verify.py
 先看[订单模拟器](engine/dynamic_benchmark.py)和[独立评分](protocol.py)，了解智能体可见的信息和验收条件。接着看[经验记忆](training/jitrl.py)如何利用历史回报调整工具得分，以及[控制器](training/stream_runner.py)如何处理停滞和重复动作。最后可沿着[轨迹重建](repair.py)、[训练样本生成](matched/design.py)、[LoRA 训练](matched/experiment.py)和[无记忆评测](matched/analyze_successor.py)追踪一条经验的去向。
 
 运行 `python -B challenge.py` 可以比较内置策略。在项目根目录创建 `my_policy.py`，编写接收公开状态、返回工具名称的 `choose` 函数，再运行 `python -B challenge.py --policy my_policy:choose`，即可测试自己的策略。
+
+## 软件引用与许可
+
+引用本研究的代码和评测记录时，请使用对应版本的软件 DOI。
+
+Shang, K. (2026). *ContinualAgent: Auditing Episodic Memory Retirement in Tool Agents* (v1.0.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25661428](https://doi.org/10.5281/zenodo.25661428)
+
+[发布版](https://github.com/Humorp/ContinualAgent/tree/v1.0.0)与论文所列提交 `b01337d` 仅在引用文件 `CITATION.cff` 上有差异。要复核归档版本，请在新克隆的仓库中先运行 `git switch --detach v1.0.0`，再运行 `python -B verify.py`。
 
 经验模块参考 [JitRL 论文](https://arxiv.org/abs/2601.18510)的思路独立实现。[原作者仓库](https://github.com/liushiliushi/JitRL)提供了原研究的代码。本项目代码和随附说明采用 [MIT 许可](LICENSE)，外部模型和依赖各自遵循原许可。
