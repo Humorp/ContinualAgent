@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the exact commit used for replay. The software archive and its results are distinct from any manuscript."
+title: "ContinualAgent: Auditing Episodic Memory Retirement in Tool Agents"
+type: software
+authors:
+  - name: "Humorp"
+repository-code: "https://github.com/Humorp/ContinualAgent"
+license: MIT
+keywords:
+  - tool agents
+  - continual learning
+  - evaluation
+  - imitation learning

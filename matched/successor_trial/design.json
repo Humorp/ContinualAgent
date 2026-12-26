@@ -1,0 +1,84 @@
+{
+  "accumulation": 4,
+  "audit": "12/12 stock-exact test_new and retain every parent success on test_old. test_range descriptive only.",
+  "base_design": "b53efd043194419a62b138775bf9e08b91247299c97624ec09fe2406491b2bf5",
+  "files": {
+    "2026110511_successor.json": "51d073e9f884433c1753c79a676e212153b17fe1cc301f9807ebb58bb1af445a",
+    "2026110512_successor.json": "a32c552bfacebdee431c1429d5489d7128444e05f5fc510b0406c3e1608bfbfe",
+    "2026110513_successor.json": "da0261653ba93cce4acb986ca79d8ac925c79dcf58573100d86074482b1db3d1",
+    "panel.json": "689a790bca98769b822b17b5e8cebaa78951f5e36e220e0e48aea31ed2834f00"
+  },
+  "fits": [
+    {
+      "arm": "successor",
+      "block": 2026110511,
+      "changed": 11,
+      "cues": 7,
+      "finish_positions": [
+        3,
+        12,
+        31,
+        45,
+        46,
+        54,
+        67,
+        71,
+        80,
+        84,
+        94
+      ],
+      "name": "2026110511_successor",
+      "previous_input": "91ac7b0dc11162e21eecf5119afe8194572c970aff0d5687cafbde4fb18e2f86",
+      "seed": 17
+    },
+    {
+      "arm": "successor",
+      "block": 2026110512,
+      "changed": 4,
+      "cues": 3,
+      "finish_positions": [
+        5,
+        13,
+        43,
+        62
+      ],
+      "name": "2026110512_successor",
+      "previous_input": "dacc57dbae7c4dce27bc5dcaa81adf6250a75072d1f2dbedb1db81589ac29e23",
+      "seed": 29
+    },
+    {
+      "arm": "successor",
+      "block": 2026110513,
+      "changed": 7,
+      "cues": 5,
+      "finish_positions": [
+        3,
+        14,
+        22,
+        54,
+        62,
+        68,
+        82
+      ],
+      "name": "2026110513_successor",
+      "previous_input": "e13a46d7f7ab4b348e2ea10e2043e0b0e19915aa6eb35ac4b0ac4547cd1dcd62",
+      "seed": 43
+    }
+  ],
+  "gate": "8/8 stock-exact dev_new and retain every parent success on dev_old; at least one parent success required",
+  "generator": "cd2b8ff0e409ca768ac02216efbfbdb3988b51fda6c811a6d696a029a7d1fb9c",
+  "intervention": "For each current finish in replace, replay the same training order through the first reconciliation error, report immediately, and use the resulting observation as its input. All targets and positions are fixed.",
+  "lr": 0.0001,
+  "new_per_fit": 64,
+  "optimizer": "AdamW clip 1.0",
+  "panel_seed": 761452,
+  "parent": "c6eb2fdc5f6c6ddebdcc44a54ea91093bc0a4b4b73d014d216d1ef20cb5e1edd",
+  "parent_config": "547085dae33e9267234ed07dc0ce8006982a3e3cf9edd2d247fdebd43e0274a8",
+  "protocol": "Paired follow-up on existing 43 tasks. One final checkpoint per seed.",
+  "replay_per_fit": 32,
+  "selection": "single final checkpoint per arm and block. No learning or external controls during evaluation.",
+  "source_design": "2e22404273180ed9a1c4bafa5b409b8008a73cd4edf6cd11a532a331aa7ac70a",
+  "success": "original simulator completion; stock-exact requires S_end=S_initial-q on reconciliation only",
+  "training_code": "8d7be54249ba91341d79723a98ecb4b8f953924a3a9b48b934bc1ba73fcb1c01",
+  "updates": 24
+}

@@ -63,6 +63,8 @@ def plan():
     weights=PARENT/'adapter_model.safetensors'
     if weights.exists() and sha(weights)!=parent:
         raise ValueError('Parent checkpoint mismatch')
+    if weights.exists() and sha(PARENT/'adapter_config.json')!=sha(ROOT/'data'/'parent_config.json'):
+        raise ValueError('Parent configuration mismatch')
     cfg={'parent':parent,'lr':1e-4,'updates':24,'new_per_fit':64,'replay_per_fit':32,'accumulation':4,
          'optimizer':'AdamW clip 1.0','panel_seed':761452,'gate':'8/8 stock-exact dev_new and retain every parent success on dev_old; at least one parent success required',
          'audit':'12/12 stock-exact test_new and retain every parent success on test_old. test_range descriptive only.',

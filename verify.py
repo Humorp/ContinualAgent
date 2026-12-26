@@ -29,6 +29,16 @@ def main():
         if read_csv(expected / name) != read_csv(ROOT / "matched" / "recheck" / name):
             sys.exit(f"Archived and replayed tables differ in {name}")
     print("All five matched reports agree with the archived tables.")
+    run("matched/test_ablation.py")
+    run("matched/test_successor.py")
+    run("matched/analyze_successor.py")
+    archive = ROOT / "matched" / "six_arm_report"
+    rebuilt = ROOT / "matched" / "recheck" / "six_arm"
+    reports = ["summary", "measurements", "paired", "changes", "episodes", "failures", "successor_fits"]
+    for name in reports:
+        if read_csv(archive / (name + ".csv")) != read_csv(rebuilt / (name + ".csv")):
+            sys.exit(f"Six-arm replay disagrees with the archived {name} table")
+    print("Six arms verified. All seven CSV tables match the archive.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,168 @@
+{
+  "accumulation": 4,
+  "audit": "12/12 stock-exact test_new and retain every parent success on test_old. test_range descriptive only.",
+  "base_design": "b53efd043194419a62b138775bf9e08b91247299c97624ec09fe2406491b2bf5",
+  "files": {
+    "2026110511_replace.json": "91ac7b0dc11162e21eecf5119afe8194572c970aff0d5687cafbde4fb18e2f86",
+    "2026110511_single.json": "b832e30075d90ee9b863dff05010cddb6343647e1616db6190dd132b2602a6e4",
+    "2026110512_replace.json": "dacc57dbae7c4dce27bc5dcaa81adf6250a75072d1f2dbedb1db81589ac29e23",
+    "2026110512_single.json": "d847b8e38cfe6b33027d3908dd38efe95adf2bdca2b9c65da710c68970d744fa",
+    "2026110513_replace.json": "e13a46d7f7ab4b348e2ea10e2043e0b0e19915aa6eb35ac4b0ac4547cd1dcd62",
+    "2026110513_single.json": "be74253b9de423f5d3f579bc5035184d31492c17b4b6918332741611458c3b73",
+    "panel.json": "689a790bca98769b822b17b5e8cebaa78951f5e36e220e0e48aea31ed2834f00"
+  },
+  "fits": [
+    {
+      "arm": "single",
+      "block": 2026110511,
+      "cues": 12,
+      "distinct": 64,
+      "name": "2026110511_single",
+      "new_episodes": 24,
+      "positions": [
+        3,
+        11,
+        13,
+        17,
+        22,
+        23,
+        25,
+        26,
+        56,
+        60,
+        66,
+        78
+      ],
+      "reports": 12,
+      "seed": 17,
+      "source": "463c93004fea8520f56dc004116f81971aa3cd0b419f10158aa81c79e7c84df0",
+      "transfers": 0
+    },
+    {
+      "arm": "replace",
+      "block": 2026110511,
+      "cues": 7,
+      "distinct": 60,
+      "name": "2026110511_replace",
+      "new_episodes": 24,
+      "positions": [
+        26,
+        36,
+        39,
+        43,
+        64,
+        77,
+        85
+      ],
+      "reports": 27,
+      "seed": 17,
+      "source": "463c93004fea8520f56dc004116f81971aa3cd0b419f10158aa81c79e7c84df0",
+      "transfers": 2
+    },
+    {
+      "arm": "single",
+      "block": 2026110512,
+      "cues": 12,
+      "distinct": 64,
+      "name": "2026110512_single",
+      "new_episodes": 24,
+      "positions": [
+        30,
+        33,
+        46,
+        51,
+        52,
+        55,
+        57,
+        68,
+        69,
+        82,
+        89,
+        94
+      ],
+      "reports": 12,
+      "seed": 29,
+      "source": "e64db902466185f1089acef258b658f77fe83f3d203127584dd91de1cdcf7532",
+      "transfers": 0
+    },
+    {
+      "arm": "replace",
+      "block": 2026110512,
+      "cues": 3,
+      "distinct": 53,
+      "name": "2026110512_replace",
+      "new_episodes": 24,
+      "positions": [
+        7,
+        57,
+        89
+      ],
+      "reports": 31,
+      "seed": 29,
+      "source": "e64db902466185f1089acef258b658f77fe83f3d203127584dd91de1cdcf7532",
+      "transfers": 2
+    },
+    {
+      "arm": "single",
+      "block": 2026110513,
+      "cues": 12,
+      "distinct": 64,
+      "name": "2026110513_single",
+      "new_episodes": 24,
+      "positions": [
+        13,
+        32,
+        39,
+        47,
+        52,
+        56,
+        57,
+        64,
+        70,
+        77,
+        78,
+        86
+      ],
+      "reports": 12,
+      "seed": 43,
+      "source": "d7f6af9199f1af1d00910c5070d87fd7e17649a0af7911b4e9b627a7cb43d698",
+      "transfers": 0
+    },
+    {
+      "arm": "replace",
+      "block": 2026110513,
+      "cues": 5,
+      "distinct": 58,
+      "name": "2026110513_replace",
+      "new_episodes": 24,
+      "positions": [
+        38,
+        43,
+        46,
+        70,
+        95
+      ],
+      "reports": 26,
+      "seed": 43,
+      "source": "d7f6af9199f1af1d00910c5070d87fd7e17649a0af7911b4e9b627a7cb43d698",
+      "transfers": 8
+    }
+  ],
+  "gate": "8/8 stock-exact dev_new and retain every parent success on dev_old; at least one parent success required",
+  "lr": 0.0001,
+  "new_per_fit": 64,
+  "optimizer": "AdamW clip 1.0",
+  "panel_seed": 761452,
+  "parent": "c6eb2fdc5f6c6ddebdcc44a54ea91093bc0a4b4b73d014d216d1ef20cb5e1edd",
+  "parent_config": "547085dae33e9267234ed07dc0ce8006982a3e3cf9edd2d247fdebd43e0274a8",
+  "protocol": "Post-hoc ablations. No selection on the previously evaluated 43-case panel.",
+  "replay_per_fit": 32,
+  "selection": "single final checkpoint per arm and block. No learning or external controls during evaluation.",
+  "success": "original simulator completion; stock-exact requires S_end=S_initial-q on reconciliation only",
+  "training_code": "8d7be54249ba91341d79723a98ecb4b8f953924a3a9b48b934bc1ba73fcb1c01",
+  "updates": 24,
+  "variants": {
+    "replace": "Original sampled rows, changing only inventory_v2 to report_stock at the public trigger",
+    "single": "Rebuilt with one report per training episode, resampled with matched seeds"
+  }
+}

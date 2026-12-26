@@ -25,9 +25,9 @@ def validate_weights(folder):
             return floats
         return {k:unpack(x) for k,x in tensors.items()}
 
-def audit_fit(meta,cfg,recorded):
+def audit_fit(meta,cfg,recorded,folder=TRIAL):
     name=meta['name']
-    d=TRIAL/'fits'/name
+    d=folder/'fits'/name
     m=read(d/'metrics.json') if recorded is None else recorded[name]
     assert m['name']==name and m['seed']==meta['seed'] and m['arm']==meta['arm']
     assert len(m['sha256'])==64 and int(m['sha256'],16)>0 and m['sha256']!=cfg['parent']
@@ -41,7 +41,7 @@ def audit_fit(meta,cfg,recorded):
     assert m['parent']==cfg['parent'] and m['input_sha256']==cfg['files'][name+'.json']
     assert math.isfinite(m['delta_norm']) and m['delta_norm']>0
     assert m['updates']==24 and len(m['losses'])==96 and all(math.isfinite(x) for x in m['losses'])
-    train=read(TRIAL/'inputs'/(name+'.json'))
+    train=read(folder/'inputs'/(name+'.json'))
     assert len(train)==96 and sum(r['source_kind']=='cycle1_train_replay' for r in train)==32
     assert all(x['source_task_id'].startswith('train-') for x in train)
     return dict(**meta,updates=m['updates'],delta_norm=m['delta_norm'],adapter=m['sha256'])

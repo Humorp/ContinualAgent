@@ -23,5 +23,9 @@ __pycache__/
 /matched/local_report/
 /matched/trial/fits/
 /matched/trial/eval/
+/matched/ablation_trial/fits/
+/matched/ablation_trial/eval/
+/matched/successor_trial/fits/
+/matched/successor_trial/eval/
 .DS_Store
 Thumbs.db

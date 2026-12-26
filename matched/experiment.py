@@ -159,8 +159,6 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--model',type=Path,required=True)
     model=p.parse_args().model
-    if not (PARENT/'adapter_model.safetensors').is_file():
-        p.error('GPU fitting requires the original parent adapter under adapters/parent/')
     cfg=plan()
     assert sha(model/'config.json')==read(ROOT/'data'/'backbone.json')['files']['config.json']
     log('loading',model.name)
